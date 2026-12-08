@@ -1,0 +1,224 @@
+---
+common:
+  privacy_draft_title: Draft – not approved for publication
+  privacy_draft_notice: This working version is not a final privacy policy. It contains expressly unresolved review points and unverified legacy statements. Do not use it as an approved legal document or for App Store listings.
+  nav: Navigation
+  apps: Apps
+  all: All apps
+  legal: Legal
+  company: Visit the mehr.wert website
+  languages: Language
+  skip: Skip to content
+  more: Explore app
+  download: View on the App Store
+  features: What’s inside
+  faq: Frequently asked questions
+  support: Support
+  privacy: Privacy
+  terms: Terms of use
+  provider: Provider information
+  back: All apps
+  footer: Apps from the mehr.wert community.
+  details: Good to know
+  contact: Questions or feedback?
+  contact_text: Have a question about the app, need support or want to share something with us? Just send us an email.
+  contact_button: Send an email
+  legal_intro: Documents and contact details, organised by app.
+  pending: This document is not available here yet. The app-specific version will
+    be reviewed and added before publication.
+  provider_pending: The provider assignment and full contact details will be verified
+    before publication. Approved provider information is not available here yet.
+  support_pending: Contact details for this app will be announced with the product.
+  website: This website
+  website_pending: The legal notice and privacy policy for this website will be added
+    before publication. Providers of individual apps are listed separately.
+  photo: Original product photograph; the current app interface may differ.
+  new_status: Not yet announced
+  error: This page could not be found.
+  error_description: Return to the app overview to continue.
+  store_note: See the App Store for current availability, requirements and in-app
+    purchases.
+  ready: Explore the app.
+  legal_description: Support, privacy, terms of use and provider information.
+  website_imprint: Website legal notice
+  website_privacy: Website privacy
+pages:
+  home:
+    title: Good apps make life easier.
+    description: Bubble for your Mac. myWork for your working hours. myMoney for your
+      finances. Explore apps from the mehr.wert community.
+    intro: Less effort, more clarity and control over the things that matter to you. Discover our apps for your digital everyday life – thoughtfully designed, easy to use and built with your privacy in mind.
+    eyebrow: mehr.wert Apps
+apps:
+  mywork:
+    name: myWork
+    card:
+      category: Time tracking
+      tagline: Your working hours. Easily managed.
+      text: Track your working hours automatically or with just a few taps. Keep an eye on overtime, projects and earnings – on iPhone, iPad, Mac and Apple Watch.
+      cta: Explore myWork
+    category: Time tracking
+    tagline: Your working hours. In view.
+    description: Track working hours and keep an overview of jobs, projects and overtime.
+    intro: Start the timer or enter your hours manually. myWork helps you keep a record
+      of your working day.
+    image_alt: 'myWork on an iPhone: active time tracking showing start time, end
+      time and a break.'
+    benefits:
+    - title: Record your time
+      text: Use the timer, enter hours manually or start and stop tracking based on
+        your location.
+    - title: Organise your work
+      text: Manage multiple jobs, projects and clients. Group entries with tags.
+    - title: Create reports
+      text: Export your hours using configurable templates.
+    features:
+    - title: Breaks and time off
+      text: Automatic breaks and entries for holidays, public holidays and sick leave.
+    - title: Multiple devices
+      text: Optional iCloud sync and Apple Watch support.
+    - title: Working time models
+      text: Weekly target hours, monthly hours and other models for your time tracking.
+    faq:
+    - question: Can I enter hours manually?
+      answer: Yes. You can enter hours manually as well as use the timer.
+    - question: Can I manage multiple projects?
+      answer: Yes. You can create multiple jobs, projects or clients and group entries
+        with tags.
+    - question: How does synchronisation work?
+      answer: myWork offers optional synchronisation through iCloud.
+  mymoney:
+    name: myMoney
+    card:
+      category: Finance
+      tagline: Your money. A clear overview.
+      text: Record income and expenses in seconds, keep track of your budgets and see where your money goes. No complicated spreadsheets needed.
+      cta: Explore myMoney
+    category: Personal finance
+    tagline: See where your money goes.
+    description: Record income and expenses, track budgets and review your transactions.
+    intro: 'A household budget book for everyday use: record income and expenses and
+      see how your budget develops.'
+    image_alt: 'myMoney on an iPhone: budget overview with income and expenses.'
+    benefits:
+    - title: Record transactions
+      text: Track income and expenses against your budget.
+    - title: Your own categories
+      text: Organise transactions with personalised categories.
+    - title: See the bigger picture
+      text: Use charts, search and filters to review your finances.
+    features:
+    - title: Take your data with you
+      text: Export transactions as CSV.
+    - title: Back up and restore
+      text: Back up your data through iCloud and restore it when needed.
+    faq: []
+  bubble:
+    name: Bubble
+    category: Bubble for macOS
+    tagline: Your internet. Your rules.
+    description: Filter unwanted domains on your Mac with Bubble. Use existing filter
+      lists, personal block and allow rules, and optional content categories.
+    seo_title: Bubble for macOS – Filter unwanted websites and domains
+    intro: 'Unwanted ads, distracting websites, or content you''d rather avoid: Bubble
+      helps filter domains before a connection is made. On your Mac, not just in one
+      browser.'
+    image_alt: ''
+    card:
+      category: For macOS
+      text: Filter unwanted websites and familiar online distractions using personalized
+        rules that stay with you on your Mac.
+      cta: Explore Bubble
+    assets:
+      label: Image placeholder
+      icon: App icon to follow
+      hero: Bubble on your Mac
+      hero_note: An original screenshot of the macOS app will be added here. This
+        is not a product interface.
+    secondary_cta: How Bubble works
+    benefits:
+    - title: Fewer distractions
+      text: Filter known advertising and tracking domains, along with websites you'd
+        prefer not to visit.
+    - title: Make your own rules
+      text: Start with existing filter lists. Block specific domains or allow exceptions
+        whenever you need to.
+    - title: More than a browser extension
+      text: Bubble uses DNS filtering on macOS, so its rules can apply beyond an individual
+        browser. Some apps and DNS configurations may bypass them.
+    about:
+      title: A more intentional space online.
+      text: We encounter content online that we would rather avoid, or deliberately
+        limit for others. Bubble lets you choose which domains should be reachable
+        and shape your own space online.
+    features:
+    - title: Start with filter lists
+      text: Choose from existing lists of unwanted domains and adapt them to your
+        needs.
+    - title: Block or allow individual sites
+      text: Add your own exceptions and blocking rules, without managing complex network
+        settings.
+    - title: Optional social media and adult-content filters
+      text: Limit access to selected categories of domains – for example, as one part
+        of your family's online rules.
+    - title: Filtering that travels with your Mac
+      text: Bubble isn't tied to your home Wi-Fi or router. Its effectiveness can
+        still depend on device settings and individual apps.
+    gallery:
+      title: A closer look at Bubble
+      note: Original screenshots will be added here.
+      items:
+      - key: lists
+        title: Manage filter lists
+      - key: rules
+        title: Allow and block domains
+      - key: categories
+        title: Optional content filters
+    audience:
+      title: Who is Bubble for?
+      items:
+      - title: For people who want to choose for themselves.
+        text: If you want fewer unwanted distractions and more control over the websites
+          your Mac can reach.
+      - title: For families who want to set clear boundaries.
+        text: Bubble can help block selected domains and content categories. It does
+          not replace age-appropriate guidance, complete parental controls or measures
+          to prevent filters being bypassed.
+    explanation:
+      title: How does Bubble work?
+      text: Bubble checks domain lookups against the rules you choose. It can stop
+        connections to listed domains, but it doesn't inspect every page, post, image,
+        or video within an allowed service.
+      limits: DNS filtering cannot detect every dangerous or unsuitable item. Some
+        apps or custom DNS connections may bypass it.
+      limits_title: The limits of filtering
+      platform: Bubble is a macOS system extension for DNS filtering. iOS and iPadOS
+        are planned, but are not yet available.
+    faq:
+    - question: Does Bubble only work in Safari?
+      answer: No. It's designed for DNS filtering across macOS, although some apps
+        or custom DNS settings may bypass the filter.
+    - question: Do I need to build my own lists?
+      answer: No. Start with existing filter lists and personalize them as needed.
+    - question: Can I allow a blocked website?
+      answer: Yes. Add it to your personal allowlist.
+    - question: Does Bubble provide complete parental protection?
+      answer: No. Category-based domain filtering can help restrict access, but cannot
+        detect every unsuitable item or replace parental guidance and other safeguards.
+    - question: Is Bubble available for iPhone or iPad?
+      answer: Not yet. macOS comes first; iOS and iPadOS are planned for later.
+    download:
+      title: Make more of the internet your own space.
+      text: Choose what your Mac can connect to – with rules you control.
+      cta: Get Bubble for Mac
+      closing_cta: Explore Bubble for Mac
+      status: A download is not available here yet. The release date and distribution
+        channel will be announced.
+      anchor: Download status
+    legal:
+      pending: 'Not yet approved: no valid legal document for Bubble is available
+        here yet. A reviewed version will be added before publication.'
+      provider: 'Intended provider: mehr.wert Software und IT Beratung GmbH. The assignment
+        and full provider information have not yet been approved.'
+      support: The support address for Bubble is still to be confirmed and will be
+        added here.

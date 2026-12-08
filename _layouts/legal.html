@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{% assign copy = site.translations[site.lang] %}
+{% assign product = copy.apps[page.app_id] %}
+{% assign app = site.apps | where: 'app_id', page.app_id | first %}
+<section class="hero">
+<div class="shell">
+<p class="eyebrow">{{ product.name | default: copy.common.website }}</p>
+<h1>{{ copy.common[page.title_key] }}</h1>
+</div>
+</section>
+<section class="section shell prose">{% if page.app_id %}
+{% if page.privacy_draft %}
+<aside class="privacy-draft" aria-label="{{ copy.common.privacy_draft_title }}">
+  <h2>{{ copy.common.privacy_draft_title }}</h2>
+  <p>{{ copy.common.privacy_draft_notice }}</p>
+</aside>
+{% capture privacy_path %}privacy/{{ site.lang }}/{{ page.app_id }}.md{% endcapture %}
+{% capture privacy_content %}{% include {{ privacy_path }} %}{% endcapture %}
+<div class="privacy-document">{{ privacy_content | markdownify }}</div>
+{% elsif page.legal_type == 'support' %}
+{% if app.support_email %}<p>{{ copy.common.contact_text }}</p>
+<p>
+<a href="mailto:{{ app.support_email }}">{{ app.support_email }}</a>
+</p>{% else %}<p>{{ product.legal.support | default: copy.common.support_pending }}</p>{% endif %}
+{% elsif page.legal_type == 'provider' %}<p>{{ product.legal.provider | default: copy.common.provider_pending }}</p>{% else %}<p>{{ product.legal.pending | default: copy.common.pending }}</p>{% endif %}
+{% include legal-links.html app=app %}<p>
+<a href="{{ app.url | localized_url }}">← {{ product.name }}</a>
+</p>{% else %}<p>{{ copy.common.website_pending }}</p>{% endif %}{{ content }}</section>

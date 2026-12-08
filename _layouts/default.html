@@ -1,0 +1,37 @@
+{% assign copy = site.translations[site.lang] %}
+{% assign product = copy.apps[page.app_id] %}
+{% if page.app_id %}
+{% capture meta_title %}{{ product.name }} · {% if page.legal_type %}{{ copy.common[page.legal_type] }}{% else %}{{ product.category }}{% endif %} | mehr.wert Apps{% endcapture %}
+{% if page.legal_type %}{% capture meta_description %}{{ product.name }} · {{ copy.common[page.legal_type] }}. {{ copy.common.legal_description }}{% endcapture %}{% else %}{% assign meta_description = product.description %}{% endif %}
+{% unless page.legal_type %}{% if product.seo_title %}{% assign meta_title = product.seo_title %}{% endif %}{% endunless %}
+{% elsif page.page_type == 'home' %}
+{% assign meta_title = copy.pages.home.title | append: ' | mehr.wert Apps' %}
+{% assign meta_description = copy.pages.home.description %}
+{% else %}
+{% capture meta_title %}{{ copy.common[page.title_key] }} | mehr.wert Apps{% endcapture %}
+{% assign meta_description = copy.common.legal_description %}
+{% endif %}
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ meta_title | strip | escape }}</title>
+<meta name="description" content="{{ meta_description | escape }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url | localized_url }}">
+<link rel="alternate" hreflang="de" href="{{ site.url }}{{ site.baseurl_root }}{{ page.url }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}{{ site.baseurl_root }}/en{{ page.url }}">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl_root }}{{ page.url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ meta_title | strip | escape }}">
+<meta property="og:description" content="{{ meta_description | escape }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url | localized_url }}">
+<meta property="og:locale" content="{% if site.lang == 'de' %}de_DE{% else %}en_GB{% endif %}">{% assign social_image = page.image | default: '/assets/images/favicon.png' %}<meta property="og:image" content="{{ site.url }}{{ social_image | asset_url }}">
+<meta property="og:image:alt" content="{{ product.image_alt | default: 'mehr.wert' | escape }}">
+<meta name="theme-color" content="#251d39">{% if site.test_environment or page.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}<link rel="icon" href="{{ '/assets/images/favicon.png' | asset_url }}">
+<link rel="stylesheet" href="{{ '/assets/scss/style.css' | asset_url }}">
+<script src="{{ '/assets/js/navigation.js' | asset_url }}" defer>
+</script>
+</head>
+<body>{% include header.html %}<main id="main" tabindex="-1">{{ content }}</main>{% include footer.html %}</body>
+</html>

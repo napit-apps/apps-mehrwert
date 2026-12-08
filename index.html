@@ -1,0 +1,29 @@
+---
+page_type: home
+---
+{% assign copy = site.translations[site.lang] %}
+<section class="hero">
+<div class="shell">
+<p class="eyebrow">{{ copy.pages.home.eyebrow }}</p>
+<h1>{{ copy.pages.home.title }}</h1>
+<p class="lead">{{ copy.pages.home.intro }}</p>
+</div>
+</section>
+<section class="shell portfolio" aria-label="{{ copy.common.apps }}">
+{% assign ordered_apps = site.apps | sort: 'order' %}
+{% for app in ordered_apps %}
+{% assign product = copy.apps[app.app_id] %}
+<article class="app-tile app-tile-{{ app.app_id }} {% if app.featured %}app-tile-featured {% endif %}{% if app.unannounced %}app-tile-pending{% endif %}">
+<div class="tile-copy">
+<p class="eyebrow">{{ product.card.category | default: product.category }}</p>{% if app.icon %}<img class="app-icon" src="{{ app.icon | asset_url }}" width="72" height="72" alt="">{% elsif app.asset_placeholders %}<span class="icon-placeholder">{{ product.assets.icon }}</span>{% endif %}<h2>{{ product.name }}</h2>
+<p>{{ product.card.tagline | default: product.tagline }}</p>{% if product.card.text %}<p class="tile-description">{{ product.card.text }}</p>{% endif %}
+<a class="text-link" href="{{ app.url | localized_url }}">{{ product.card.cta | default: copy.common.more }}<span class="sr-only">: {{ product.name }}</span>
+<span aria-hidden="true"> ↗</span>
+</a>
+</div>
+{% if app.image %}<figure>
+<img src="{{ app.image | asset_url }}" alt="{{ product.image_alt | escape }}" width="{{ app.image_width }}" height="{{ app.image_height }}" {% unless forloop.first %}loading="lazy"{% endunless %} decoding="async">
+</figure>{% elsif app.asset_placeholders %}{% include product-placeholder.html title=product.assets.hero note=product.assets.hero_note %}{% else %}<div class="pending-note">
+<span>{{ copy.common.new_status }}</span>
+</div>{% endif %}
+</article>{% endfor %}</section>

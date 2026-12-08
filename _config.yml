@@ -1,0 +1,29 @@
+url: "https://apps.mehrwert.tech"
+baseurl: ""
+title: "mehr.wert Apps"
+default_lang: de
+languages: [de, en]
+default_locale_in_subfolder: false
+exclude_from_localizations: [assets, robots.txt, CNAME]
+plugins:
+  - jekyll-multiple-languages-plugin
+  - jekyll-sitemap
+collections:
+  apps:
+    output: true
+    permalink: /:name/
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+  - scope:
+      path: ""
+      type: apps
+    values:
+      layout: app
+sass:
+  sass_dir: assets/scss
+  style: compressed
+exclude: [README.md, Gemfile, Gemfile.lock, docs, scripts, vendor, .github]
+test_environment: false

@@ -1,0 +1,3 @@
+<ul class="legal-links">{% for kind in site.data.legal_types %}<li>
+<a href="{{ include.app.url | append: kind | append: '/' | localized_url }}">{{ copy.common[kind] }}</a>
+</li>{% endfor %}</ul>

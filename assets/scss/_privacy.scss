@@ -1,0 +1,17 @@
+// Scoped legal typography: no changes to product or marketing sections.
+.privacy-draft {
+  max-width: 75ch;
+  padding: 24px;
+  margin-bottom: 48px;
+  border-left: 3px solid $primary-color-dark;
+  background: #e2eee6;
+  h2 { font-size: 1.45rem; }
+}
+.privacy-document {
+  max-width: 75ch;
+  overflow-wrap: anywhere;
+  h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); margin: 48px 0 20px; }
+  h3 { font-size: 1.2rem; margin: 28px 0 16px; }
+  ul { padding-left: 1.5em; }
+  li { margin-block: 8px; }
+}

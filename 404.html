@@ -1,0 +1,17 @@
+---
+permalink: /404.html
+title_key: error
+noindex: true
+sitemap: false
+---
+{% assign copy = site.translations[site.lang] %}
+<section class="hero">
+<div class="shell">
+<p class="eyebrow">404</p>
+<h1>{{ copy.common.error }}</h1>
+<p class="lead">{{ copy.common.error_description }}</p>
+<div class="actions">
+<a class="button" href="{{ '/' | localized_url }}">{{ copy.common.all }}</a>
+</div>
+</div>
+</section>

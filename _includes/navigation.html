@@ -1,0 +1,21 @@
+<ul class="menu">
+<li>
+<details>
+<summary>{{ copy.common.apps }}</summary>
+<ul>
+<li>
+<a href="{{ '/' | localized_url }}">{{ copy.common.all }}</a>
+</li>{% assign ordered_apps = site.apps | sort: 'order' %}
+{% for item in ordered_apps %}<li>
+<a href="{{ item.url | localized_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ copy.apps[item.app_id].name }}</a>
+</li>{% endfor %}</ul>
+</details>
+</li>
+<li>
+<a href="{{ '/legal/' | localized_url }}"{% if page.url == '/legal/' %} aria-current="page"{% endif %}>{{ copy.common.legal }}</a>
+</li>
+<li>
+<a class="company-link" href="https://mehrwert.tech{% if site.lang == 'en' %}/en/{% else %}/{% endif %}">{{ copy.common.company }} <span aria-hidden="true">↗</span>
+</a>
+</li>
+</ul>
