@@ -1,6 +1,8 @@
 ---
 {
   "app_id": "mywork",
+  "layout": "mywork",
+  "original_store_url": "https://apps.apple.com/de/app/mywork/id487617582?l=de#?platform=iphone",
   "order": 2,
   "provider_candidate": "Marcel Russ",
   "provider_verified": false,

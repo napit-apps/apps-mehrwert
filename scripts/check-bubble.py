@@ -21,9 +21,9 @@ class Document(HTMLParser):
 root=Path(sys.argv[1] if len(sys.argv)>1 else '_site')
 for prefix, title, status in [('', 'Bubble für macOS – Websites und unerwünschte Domains filtern', 'Der Download ist hier noch nicht verfügbar.'),('en/', 'Bubble for macOS – Filter unwanted websites and domains', 'A download is not available here yet.')]:
     home=Document(root/prefix/'index.html')
-    # First two groups are desktop/mobile navigation; third is portfolio order.
+    # Each navigation has a direct product link and an overview link per app.
     links=[url.rstrip('/').split('/')[-1] for url in home.links if url.rstrip('/').split('/')[-1] in ['bubble','mywork','mymoney']]
-    assert links==['bubble','mywork','mymoney']*3, (prefix,links)
+    assert links==['bubble','bubble','mywork','mywork','mymoney','mymoney']*2+['bubble','mywork','mymoney'], (prefix,links)
     product=Document(root/prefix/'bubble/index.html')
     text=' '.join(product.text)
     assert product.titles==[title]

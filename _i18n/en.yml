@@ -4,6 +4,9 @@ common:
   privacy_draft_notice: This working version is not a final privacy policy. It contains expressly unresolved review points and unverified legacy statements. Do not use it as an approved legal document or for App Store listings.
   nav: Navigation
   apps: Apps
+  app_menu: App submenu
+  product_overview: Product overview
+  privacy_policy: Privacy policy
   all: All apps
   legal: Legal
   company: Visit the mehr.wert website
@@ -222,3 +225,136 @@ apps:
         and full provider information have not yet been approved.'
       support: The support address for Bubble is still to be confirmed and will be
         added here.
+
+mywork_detail:
+  {
+    "eyebrow": "Time tracking that fits your life!",
+    "title": "Efficient time tracking: Simple, Reliable, Secure",
+    "intro": "myWork makes time tracking effortless and precise. Save yourself the stress and stay on top of things – so you can focus on what really matters to you.",
+    "hero_alt": "myWork on iPhone, iPad and Mac",
+    "illustration_alt": "Time tracking illustration",
+    "problem_title": "Time tracking that takes the pressure off.",
+    "problem_paragraphs": [
+      "Sound familiar? Paper timesheets, inaccurate records or simply the feeling that you are losing track? Time tracking can be complicated and time-consuming – but it doesn't have to be.",
+      "With myWork, you can put an end to the chaos and effort. Whether you work on different projects or simply want to keep an eye on your working hours, myWork gives you a simple, precise and reliable solution."
+    ],
+    "benefits": [
+      {
+        "title": "Fast",
+        "text": "Start tracking your time with just one click and let myWork handle the rest – without draining your battery.",
+        "icon": "/assets/images/apps/mywork/clock-icon.png"
+      },
+      {
+        "title": "Flexible",
+        "text": "Manage multiple jobs, clients or projects and record your time individually – including holidays, public holidays and sick leave.",
+        "icon": "/assets/images/apps/mywork/grid-icon.png"
+      },
+      {
+        "title": "Secure",
+        "text": "Your data belongs to you. It stays safe on your device – without servers or third parties.",
+        "icon": "/assets/images/apps/mywork/lock-icon.png"
+      }
+    ],
+    "privacy_cta": "More",
+    "features_title": "Everything you need to track your time – and more.",
+    "features_intro": "myWork combines powerful features with ease of use to help you organise your working hours efficiently. Discover the features that make the difference.",
+    "features": [
+      {
+        "title": "Manage your jobs with ease",
+        "text": "Whether you work for several clients or on different projects, personal tags and flexible working-time models help you stay on top of everything.",
+        "icon": "/assets/images/apps/mywork/projects-icon.png"
+      },
+      {
+        "title": "Sync across all your devices",
+        "text": "With iCloud, you can sync your data securely and access it anytime, anywhere – on your iPhone, iPad and Mac (with an M1 processor or later).",
+        "icon": "/assets/images/apps/mywork/icloud-icon.png"
+      },
+      {
+        "title": "Automate your day",
+        "text": "Automatic breaks, location-based start and stop for time tracking, and iCloud synchronisation mean less effort and greater efficiency.",
+        "icon": "/assets/images/apps/mywork/automate-icon.png"
+      },
+      {
+        "title": "Apple Watch & Dark Mode",
+        "text": "Use myWork conveniently from your Apple Watch and adapt the app to your surroundings with Dark Mode.",
+        "icon": "/assets/images/apps/mywork/applewatch-icon.png"
+      },
+      {
+        "title": "Security comes first",
+        "text": "Your data stays locally on your device. No servers, no sharing with third parties.",
+        "icon": "/assets/images/apps/mywork/lock-icon-dark.png"
+      },
+      {
+        "title": "Export your time records with ease",
+        "text": "Use templates to create customised reports for projects, clients or your personal records.",
+        "icon": "/assets/images/apps/mywork/export-icon.png"
+      }
+    ],
+    "try_text": "Try myWork for free now and discover how straightforward time tracking can be.",
+    "try_cta": "Try it now",
+    "reviews_title": "What users say about myWork",
+    "stats": [
+      {
+        "title": "Over 250,000 downloads",
+        "text": "myWork is valued and used around the world."
+      },
+      {
+        "title": "More than 50,000 active devices",
+        "text": "myWork is your reliable everyday companion."
+      },
+      {
+        "title": "Over 4,700 top ratings",
+        "text": "Our users give myWork an average rating of 4.6 stars."
+      }
+    ],
+    "faq_title": "Frequently asked questions (FAQ)",
+    "faq": [
+      {
+        "question": "How does time tracking work in the app?",
+        "answer": "myWork lets you start tracking your time with just one click. You can choose between manual entry and an automated stopwatch. You can also clock your working hours automatically at your workplaces or copy existing entries."
+      },
+      {
+        "question": "Can I manage several projects or clients at the same time?",
+        "answer": "Yes, you can create as many jobs, projects or clients as you like and group your entries with personal tags."
+      },
+      {
+        "question": "How is data synchronised between my devices?",
+        "answer": "Your data is synchronised via iCloud, so you can use it seamlessly on your iPhone, iPad and Mac."
+      },
+      {
+        "question": "What happens if I close the app while tracking time?",
+        "answer": "No problem – myWork keeps running in the background and uses very little battery. The next time you open it, you can pick up right where you left off."
+      },
+      {
+        "question": "Does the app support different working-time models?",
+        "answer": "Yes, myWork offers various models, such as weekly target hours, monthly hours or custom working hours."
+      },
+      {
+        "question": "Can I record breaks automatically?",
+        "answer": "Yes, myWork has an automatic break feature that you can customise."
+      },
+      {
+        "question": "Is the app secure?",
+        "answer": "Absolutely. Your data stays locally on your device unless you enable optional iCloud synchronisation. There are no servers or data sharing with third parties."
+      },
+      {
+        "question": "Can I export reports?",
+        "answer": "Yes, you can customise exports of your time records using templates – perfect for clients, projects or personal documentation."
+      },
+      {
+        "question": "Does the app support public holidays, holidays and sick leave?",
+        "answer": "Yes, you can quickly and easily record activities such as holidays, public holidays, sick leave or short-time work manually."
+      },
+      {
+        "question": "Can I use the app without an internet connection?",
+        "answer": "Yes, myWork works offline. Synchronisation happens automatically once you are back online."
+      },
+      {
+        "question": "Who can I contact if I have a question or a problem?",
+        "answer": "Our support team is here for you! Simply send me an email at sag.hallo@marcelruss.de. We are happy to help."
+      }
+    ],
+    "download_title": "Try myWork now – free and without obligation!",
+    "download_text": "The basic version of myWork is free to use for life. You can also try the full version without obligation during the free trial and discover how easy time tracking can be.",
+    "download_cta": "Download now"
+  }

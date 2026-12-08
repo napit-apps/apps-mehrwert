@@ -4,6 +4,9 @@ common:
   privacy_draft_notice: Diese Arbeitsfassung ist keine endgültige Datenschutzerklärung. Sie enthält ausdrücklich offene Prüfpunkte und ungeprüfte Bestandsangaben. Bitte nicht als freigegebenes Rechtsdokument oder für App-Store-Einträge verwenden.
   nav: Navigation
   apps: Apps
+  app_menu: App-Untermenü
+  product_overview: Produktübersicht
+  privacy_policy: Datenschutzerklärung
   all: Alle Apps
   legal: Rechtliches
   company: Zur mehr.wert-Website
@@ -237,3 +240,136 @@ apps:
       provider: 'Vorgesehener Anbieter: mehr.wert Software und IT Beratung GmbH. Die
         Zuordnung und vollständigen Anbieterinformationen sind noch nicht freigegeben.'
       support: Die Supportadresse für Bubble wird noch bestätigt und hier ergänzt.
+
+mywork_detail:
+  {
+    "eyebrow": "Zeiterfassung, die zu Dir passt!",
+    "title": "Effiziente Zeiterfassung: Einfach, Verlässlich, Sicher",
+    "intro": "Mit myWork wird Zeiterfassung kinderleicht und präzise. Spar dir den Stress und behalte den Überblick – für das, was dir wirklich wichtig ist.",
+    "hero_alt": "myWork auf iPhone, iPad und Mac",
+    "illustration_alt": "Zeiterfassung Illustration",
+    "problem_title": "Zeiterfassung, die dir den Rücken freihält.",
+    "problem_paragraphs": [
+      "Kennst du das auch? Papier-Stundenzettel, ungenaue Aufzeichnungen oder einfach das Gefühl, den Überblick zu verlieren? Zeiterfassung kann kompliziert und zeitaufwendig sein – aber das muss nicht sein.",
+      "Mit myWork machst du Schluss mit Chaos und Aufwand. Egal, ob du für verschiedene Projekte arbeitest oder einfach nur deine Arbeitszeit im Blick behalten willst: myWork bietet dir eine einfache, präzise und zuverlässige Lösung."
+    ],
+    "benefits": [
+      {
+        "title": "Schnell",
+        "text": "Starte die Zeiterfassung mit nur einem Klick und lass myWork den Rest erledigen – ohne deinen Akku zu belasten.",
+        "icon": "/assets/images/apps/mywork/clock-icon.png"
+      },
+      {
+        "title": "Flexibel",
+        "text": "Verwalte mehrere Jobs, Kunden oder Projekte und erfasse deine Zeiten individuell – sogar für Urlaub, Feiertage und Krankheit.",
+        "icon": "/assets/images/apps/mywork/grid-icon.png"
+      },
+      {
+        "title": "Sicher",
+        "text": "Deine Daten gehören dir. Sie bleiben sicher auf deinem Gerät – ohne Server und ohne Dritte.",
+        "icon": "/assets/images/apps/mywork/lock-icon.png"
+      }
+    ],
+    "privacy_cta": "Mehr",
+    "features_title": "Alles, was du für deine Zeiterfassung brauchst – und mehr.",
+    "features_intro": "myWork kombiniert leistungsstarke Funktionen mit einer einfachen Bedienung, damit du deine Arbeitszeit effizient organisieren kannst. Entdecke die Features, die den Unterschied machen.",
+    "features": [
+      {
+        "title": "Verwalte deine Jobs mit Leichtigkeit",
+        "text": "Egal, ob du für mehrere Kunden arbeitest oder an verschiedenen Projekten – behalte mit persönlichen Tags und flexiblen Arbeitszeitmodellen immer den Überblick.",
+        "icon": "/assets/images/apps/mywork/projects-icon.png"
+      },
+      {
+        "title": "Synchronisierung über alle Geräte",
+        "text": "Dank iCloud kannst du deine Daten sicher synchronisieren und hast sie immer und überall verfügbar – auf deinem iPhone, iPad und deinem Mac (ab M1-Prozessor).",
+        "icon": "/assets/images/apps/mywork/icloud-icon.png"
+      },
+      {
+        "title": "Automatisiere deinen Alltag",
+        "text": "Automatische Pausen, ortsbasiertes Starten und Stoppen der Zeiterfassung und iCloud-Synchronisation sorgen für weniger Aufwand und mehr Effizienz.",
+        "icon": "/assets/images/apps/mywork/automate-icon.png"
+      },
+      {
+        "title": "Apple Watch & Dark Mode",
+        "text": "Nutze myWork bequem von deiner Apple Watch aus, und passe die App mit dem Dark Mode perfekt an deine Umgebung an.",
+        "icon": "/assets/images/apps/mywork/applewatch-icon.png"
+      },
+      {
+        "title": "Sicherheit steht an erster Stelle",
+        "text": "Deine Daten bleiben lokal auf deinem Gerät. Keine Server, keine Weitergabe an Dritte.",
+        "icon": "/assets/images/apps/mywork/lock-icon-dark.png"
+      },
+      {
+        "title": "Exportiere Zeiten kinderleicht",
+        "text": "Erstelle mit Vorlagen individuelle Berichte für Projekte, Kunden oder deine persönliche Dokumentation.",
+        "icon": "/assets/images/apps/mywork/export-icon.png"
+      }
+    ],
+    "try_text": "Probiere myWork jetzt kostenlos aus und entdecke, wie unkompliziert Zeiterfassung sein kann.",
+    "try_cta": "Jetzt ausprobieren",
+    "reviews_title": "Was Nutzer über myWork sagen",
+    "stats": [
+      {
+        "title": "Über 250.000 Downloads",
+        "text": "myWork wird weltweit geschätzt und genutzt."
+      },
+      {
+        "title": "Mehr als 50.000 aktive Geräte",
+        "text": "myWork ist dein treuer täglicher Begleiter."
+      },
+      {
+        "title": "Über 4.700 Top-Bewertungen",
+        "text": "Unsere Nutzer bewerten myWork mit durchschnittlich 4,6 Sternen."
+      }
+    ],
+    "faq_title": "Häufig gestellte Fragen (FAQ)",
+    "faq": [
+      {
+        "question": "Wie funktioniert die Zeiterfassung in der App?",
+        "answer": "myWork ermöglicht es dir, mit nur einem Klick die Zeiterfassung zu starten. Du kannst zwischen manueller Eingabe und automatisierter Stoppuhr wählen. Darüber hinaus gibt es die Möglichkeit, deine Arbeitszeit automatisch an deinen Arbeitsorten zu stempeln oder bereits erfasste Einträge zu kopieren."
+      },
+      {
+        "question": "Kann ich mehrere Projekte oder Kunden gleichzeitig verwalten?",
+        "answer": "Ja, du kannst beliebig viele Jobs, Projekte oder Kunden anlegen und mit persönlichen Tags deine Einträge gruppieren."
+      },
+      {
+        "question": "Wie werden die Daten zwischen meinen Geräten synchronisiert?",
+        "answer": "Deine Daten werden über iCloud synchronisiert, sodass du sie auf iPhone, iPad und Mac nahtlos nutzen kannst."
+      },
+      {
+        "question": "Was passiert, wenn ich die App während der Zeiterfassung schließe?",
+        "answer": "Kein Problem – myWork läuft im Hintergrund weiter und verbraucht kaum Akku. Beim nächsten Öffnen kannst du direkt an der letzten Stelle weitermachen."
+      },
+      {
+        "question": "Unterstützt die App unterschiedliche Arbeitszeitmodelle?",
+        "answer": "Ja, myWork bietet verschiedene Modelle wie Wochen-Sollstunden, Monatsstunden oder benutzerdefinierte Arbeitszeiten."
+      },
+      {
+        "question": "Kann ich Pausen automatisch erfassen lassen?",
+        "answer": "Ja, myWork hat eine automatische Pausenfunktion, die du individuell anpassen kannst."
+      },
+      {
+        "question": "Ist die App sicher?",
+        "answer": "Absolut. Deine Daten bleiben lokal auf deinem Gerät, außer du aktivierst die optionale iCloud-Synchronisation. Es gibt keine Server oder Datenweitergabe an Dritte."
+      },
+      {
+        "question": "Kann ich Berichte exportieren?",
+        "answer": "Ja, du kannst deine Zeiten über Vorlagen individuell exportieren – perfekt für Kunden, Projekte oder persönliche Dokumentationen."
+      },
+      {
+        "question": "Gibt es eine Unterstützung für Feiertage, Urlaub und Krankheit?",
+        "answer": "Ja, du kannst Aktivitäten wie Urlaub, Feiertage, Krankheit oder Kurzarbeit schnell und einfach manuell erfassen."
+      },
+      {
+        "question": "Ist die App auch ohne Internetverbindung nutzbar?",
+        "answer": "Ja, myWork funktioniert offline. Synchronisationen erfolgen automatisch, sobald du wieder online bist."
+      },
+      {
+        "question": "An wen kann ich mich wenden, wenn ich doch mal eine Frage oder ein Problem habe?",
+        "answer": "Unser Support-Team ist für dich da! Schreibe mir einfach eine E-Mail an sag.hallo@marcelruss.de. Wir helfen dir gerne weiter."
+      }
+    ],
+    "download_title": "Teste myWork jetzt – kostenlos und unverbindlich!",
+    "download_text": "Die Basisversion von myWork ist ein Leben lang kostenlos nutzbar. Probiere außerdem die Vollversion unverbindlich in der kostenlosen Testphase aus und entdecke, wie einfach Zeiterfassung sein kann.",
+    "download_cta": "Jetzt herunterladen"
+  }

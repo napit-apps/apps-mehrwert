@@ -48,6 +48,11 @@ Inhaltlich fehlende Dokumente erhalten einen ehrlich übersetzten Verfügbarkeit
 Freigegebene Rechtstexte später als sprachbezogene Markdown-Dokumente einbinden;
 Originalwortlaut und Sprachkennzeichnung erhalten, keine automatischen Rechtsübersetzungen.
 
+Die App-Menüs trennen Produktlink und aufklappbares Untermenü. Native `details`
+funktionieren auch ohne JavaScript. `terms_available: true` in den App-Daten
+blendet Nutzungsbedingungen erst ein, wenn der vorhandene `terms/`-Pfad mit
+einem freigegebenen Dokument befüllt ist. Derzeit bleiben diese Einträge ausgeblendet.
+
 `provider_candidate` ist ausschließlich interne Arbeitsinformation. Erst nach
 Verifikation und vollständigem freigegebenem Text als Anbieterinformation ausgeben.
 Keine pauschale Zuordnung aller Apps zur GmbH.

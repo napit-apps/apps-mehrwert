@@ -26,8 +26,14 @@ summary { cursor: pointer; }
 .menu,.menu ul { list-style: none; padding: 0; margin: 0; }
 .menu { display: flex; align-items: center; gap: 24px; font-size: .88rem; }
 .menu a,.menu summary { display: block; padding-block: 12px; text-decoration: none; }
-.menu details { position: relative; }
-.menu details > ul { position: absolute; top: 100%; left: -20px; width: 240px; padding: 12px 20px; background: $secondary-color; box-shadow: 0 8px 20px #0002; }
+.app-menu { position: relative; padding-right: 44px; }
+.menu .app-dropdown > summary { position: absolute; top: 0; right: 0; width: 44px; min-height: 48px; display: grid; place-items: center; list-style: none; }
+.app-dropdown > summary::-webkit-details-marker { display: none; }
+.menu-chevron { width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); }
+.app-dropdown[open] .menu-chevron { transform: rotate(225deg); }
+.app-dropdown > summary:hover { color: #8ed3b4; }
+.header :focus-visible { outline-color: #8ed3b4; outline-offset: 2px; }
+.menu details > ul { position: absolute; top: 100%; left: 0; width: 260px; padding: 12px 20px; background: $secondary-color; box-shadow: 0 8px 20px #0002; }
 .header a:hover,.footer a:hover { color: #8ed3b4; }
 .company-link { color: #ddd7e6; }
 .languages { display: flex; gap: 12px; font-size: .8rem; }
@@ -35,6 +41,13 @@ summary { cursor: pointer; }
 [aria-current='page'] { text-decoration: underline !important; text-decoration-color: $primary-color !important; text-underline-offset: 6px; }
 .mobile-nav { display: none; }
 .hero { background: $secondary-color; color: white; padding: 72px 0 80px; }
+// Restrained brand gradients, following the corporate site's layered hero backgrounds.
+.portfolio-hero {
+ background:
+  radial-gradient(ellipse at 60% 0%, rgba($extra-color, .35) 0%, rgba($extra-color, 0) 65%),
+  radial-gradient(ellipse at 100% 100%, rgba($primary-color, .38) 0%, rgba($primary-color, 0) 55%),
+  linear-gradient(120deg, $secondary-color-dark 0%, $secondary-color 100%);
+}
 .hero .eyebrow { color: #8ed3b4; }
 .eyebrow { font-size: .76rem; text-transform: uppercase; letter-spacing: .14em; margin: 0 0 22px; }
 .lead { color: #e0dce6; font-size: 1.12rem; max-width: 48ch; margin-top: 28px; }
@@ -95,7 +108,7 @@ summary { cursor: pointer; }
  .desktop-nav { display: none; }
  .mobile-nav { display: block; margin-left: auto; }
  .mobile-nav > summary { padding: 12px; }
- .mobile-nav > nav { position: absolute; top: 88px; left: 0; right: 0; background: $secondary-color; padding: 20px 32px; box-shadow: 0 8px 20px #0003; }
+ .mobile-nav > nav { position: absolute; top: 100%; left: 0; right: 0; background: $secondary-color; padding: 20px 32px; max-height: calc(100dvh - 120px); overflow-y: auto; box-shadow: 0 8px 20px #0003; }
  .mobile-nav .menu { display: block; }
  .mobile-nav .menu details > ul { position: static; width: auto; box-shadow: none; padding-block: 0; }
  .product-hero { gap: 32px; }

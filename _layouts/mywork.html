@@ -1,0 +1,80 @@
+---
+layout: default
+---
+{% assign copy = site.translations[site.lang] %}
+{% assign detail = copy.mywork_detail %}
+<section id="hero" class="hero">
+  <div class="shell">
+    <p class="eyebrow">{{ detail.eyebrow }}</p>
+    <h1>{{ detail.title }}</h1>
+    <div class="actions">
+      <a href="{{ page.original_store_url }}">
+        <img src="{{ '/assets/images/apps/mywork/myWork-hero.jpg' | asset_url }}" alt="{{ detail.hero_alt | escape }}" fetchpriority="high">
+      </a>
+    </div>
+    <p class="lead">{{ detail.intro }}</p>
+  </div>
+</section>
+<section id="problem-solution" class="section shell">
+  <h2>{{ detail.problem_title }}</h2>
+  <div class="product-hero actions">
+    <img src="{{ '/assets/images/apps/mywork/activities-filtered.jpg' | asset_url }}" alt="{{ detail.illustration_alt | escape }}" loading="lazy">
+    <div>{% for paragraph in detail.problem_paragraphs %}<p>{{ paragraph }}</p>{% endfor %}</div>
+  </div>
+  <div class="features">
+    {% for benefit in detail.benefits %}
+    <article>
+      <img src="{{ benefit.icon | asset_url }}" width="32" height="32" alt="" loading="lazy">
+      <h3>{{ benefit.title }}</h3>
+      <p>{{ benefit.text }}</p>
+      {% if forloop.last %}<p><a href="{{ '/mywork/privacy/' | localized_url }}">{{ detail.privacy_cta }}</a></p>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+<section id="features" class="section tinted">
+  <div class="shell">
+    <h2>{{ detail.features_title }}</h2>
+    <p>{{ detail.features_intro }}</p>
+    <div class="features">
+      {% for feature in detail.features %}
+      <article>
+        <img src="{{ feature.icon | asset_url }}" width="48" height="48" alt="" loading="lazy">
+        <h3>{{ feature.title }}</h3>
+        <p>{{ feature.text }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    <p>{{ detail.try_text }}</p>
+    <div class="actions"><a class="button" href="{{ page.original_store_url }}">{{ detail.try_cta }}</a></div>
+  </div>
+</section>
+<section id="reviews" class="section shell">
+  <h2>{{ detail.reviews_title }}</h2>
+  <div class="features">
+    {% for stat in detail.stats %}<article><h3>{{ stat.title }}</h3><p>{{ stat.text }}</p></article>{% endfor %}
+  </div>
+</section>
+<section id="faq" class="section shell faq">
+  <h2>{{ detail.faq_title }}</h2>
+  {% for item in detail.faq %}
+  <details open>
+    <summary>{{ item.question }}</summary>
+    <p>{{ item.answer | replace: 'sag.hallo@marcelruss.de', '<a href="mailto:sag.hallo@marcelruss.de">sag.hallo@marcelruss.de</a>' }}</p>
+  </details>
+  {% endfor %}
+</section>
+<section id="cta" class="section shell">
+  <h2>{{ detail.download_title }}</h2>
+  <p>{{ detail.download_text }}</p>
+  <div class="actions"><a class="button" href="{{ page.original_store_url }}">{{ detail.download_cta }}</a></div>
+</section>
+<section id="contact" class="section support">
+  <div class="shell">
+    <h2>{{ copy.common.contact }}</h2>
+    <p>{{ copy.common.contact_text }}</p>
+    {% assign support_subject = page.support_subject[site.lang] | url_encode | replace: '+', '%20' %}
+    <div class="actions"><a class="button" href="mailto:{{ page.support_email | escape }}?subject={{ support_subject }}">{{ copy.common.contact_button }}</a></div>
+    {% include legal-links.html app=page %}
+  </div>
+</section>
