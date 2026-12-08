@@ -1,0 +1,34 @@
+// Scoped to the myWork detail page; shared product components stay unchanged.
+.mywork-page {
+  .mywork-hero { grid-template-columns: minmax(0, .85fr) minmax(0, 1.35fr); gap: clamp(32px, 4vw, 56px); }
+  .mywork-hero h1 { max-width: 17ch; font-size: clamp(2.4rem, 4vw, 4rem); }
+  .mywork-hero .lead { max-width: 46ch; }
+  .mywork-hero-canvas { min-width: 0; width: 100%; }
+  .mywork-hero-canvas img { width: 100%; height: auto; border-radius: 16px; }
+  .mywork-screen { width: min(100%, 360px); justify-self: center; }
+  .mywork-screen img { width: 100%; height: auto; border-radius: 16px; }
+  .mywork-introduction { max-width: 76ch; }
+  .mywork-introduction > p:first-child { margin-top: 0; }
+  .mywork-benefits { margin-top: 48px; }
+  .mywork-section-heading { max-width: 72ch; }
+  .mywork-section-heading h2 { max-width: 27ch; }
+  .mywork-feature-row { margin-top: 64px; gap: clamp(40px, 6vw, 88px); }
+  .mywork-feature-row + .mywork-feature-row { padding-top: 64px; border-top: 1px solid var(--line); }
+  .mywork-feature-copy { display: grid; gap: 36px; }
+  .mywork-feature-copy p { margin-top: 12px; max-width: 55ch; color: var(--muted); }
+  .mywork-photo img { width: 100%; height: auto; border-radius: 16px; }
+  .mywork-feature-row-reversed > figure { order: 2; }
+  .mywork-feature-cta { margin-top: 64px; max-width: 72ch; }
+  @media (max-width: 1000px) {
+    .mywork-hero { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+    .mywork-hero-canvas { max-width: 860px; justify-self: center; }
+  }
+  @media (max-width: 767px) {
+    .mywork-screen { width: min(100%, 300px); }
+    .mywork-feature-row { margin-top: 40px; gap: 32px; }
+    .mywork-feature-row + .mywork-feature-row { padding-top: 40px; }
+    .mywork-feature-row-reversed > figure { order: 0; }
+    .mywork-feature-copy { gap: 28px; }
+    .mywork-feature-cta { margin-top: 40px; }
+  }
+}

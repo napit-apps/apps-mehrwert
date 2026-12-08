@@ -3,29 +3,28 @@ layout: default
 ---
 {% assign copy = site.translations[site.lang] %}
 {% assign detail = copy.mywork_detail %}
+<div class="mywork-page">
 <section id="hero" class="hero">
-  <div class="shell">
-    <p class="eyebrow">{{ detail.eyebrow }}</p>
-    <h1>{{ detail.title }}</h1>
-    <div class="actions">
-      <a href="{{ page.original_store_url }}">
-        <img src="{{ '/assets/images/apps/mywork/myWork-hero.jpg' | asset_url }}" alt="{{ detail.hero_alt | escape }}" fetchpriority="high">
-      </a>
+  <div class="shell product-hero mywork-hero">
+    <div>
+      <p class="eyebrow">{{ detail.eyebrow }}</p>
+      <h1>{{ detail.problem_title }}</h1>
+      <p class="lead">{{ detail.intro }}</p>
+      <div class="actions"><a class="button" href="{{ page.original_store_url }}">{{ detail.download_cta }}</a></div>
     </div>
-    <p class="lead">{{ detail.intro }}</p>
+    <figure class="mywork-hero-canvas">
+      <img src="{{ '/assets/images/apps/mywork/myWork-hero.jpg' | asset_url }}" width="1080" height="608" alt="{{ detail.features_title | escape }}" fetchpriority="high" decoding="async">
+    </figure>
   </div>
 </section>
-<section id="problem-solution" class="section shell">
-  <h2>{{ detail.problem_title }}</h2>
-  <div class="product-hero actions">
-    <img src="{{ '/assets/images/apps/mywork/activities-filtered.jpg' | asset_url }}" alt="{{ detail.illustration_alt | escape }}" loading="lazy">
-    <div>{% for paragraph in detail.problem_paragraphs %}<p>{{ paragraph }}</p>{% endfor %}</div>
+<section id="problem-solution" class="section shell" aria-label="{{ detail.problem_title | escape }}">
+  <div class="mywork-introduction">
+    {% for paragraph in detail.problem_paragraphs %}<p>{{ paragraph }}</p>{% endfor %}
   </div>
-  <div class="features">
+  <div class="benefits mywork-benefits">
     {% for benefit in detail.benefits %}
     <article>
-      <img src="{{ benefit.icon | asset_url }}" width="32" height="32" alt="" loading="lazy">
-      <h3>{{ benefit.title }}</h3>
+      <h2>{{ benefit.title }}</h2>
       <p>{{ benefit.text }}</p>
       {% if forloop.last %}<p><a href="{{ '/mywork/privacy/' | localized_url }}">{{ detail.privacy_cta }}</a></p>{% endif %}
     </article>
@@ -34,19 +33,34 @@ layout: default
 </section>
 <section id="features" class="section tinted">
   <div class="shell">
-    <h2>{{ detail.features_title }}</h2>
-    <p>{{ detail.features_intro }}</p>
-    <div class="features">
-      {% for feature in detail.features %}
-      <article>
-        <img src="{{ feature.icon | asset_url }}" width="48" height="48" alt="" loading="lazy">
-        <h3>{{ feature.title }}</h3>
-        <p>{{ feature.text }}</p>
-      </article>
-      {% endfor %}
+    <div class="mywork-section-heading">
+      <h2>{{ detail.features_title }}</h2>
+      <p>{{ detail.features_intro }}</p>
     </div>
-    <p>{{ detail.try_text }}</p>
-    <div class="actions"><a class="button" href="{{ page.original_store_url }}">{{ detail.try_cta }}</a></div>
+    <div class="product-hero mywork-feature-row">
+      <figure class="mywork-screen">
+        <img src="{{ '/assets/images/apps/mywork/activities-filtered.jpg' | asset_url }}" width="500" height="826" alt="{{ detail.illustration_alt | escape }}" loading="lazy" decoding="async">
+      </figure>
+      <div class="mywork-feature-copy">
+        {% for feature in detail.features limit:3 %}
+        <article><h3>{{ feature.title }}</h3><p>{{ feature.text }}</p></article>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="product-hero mywork-feature-row mywork-feature-row-reversed">
+      <figure class="mywork-photo">
+        <img src="{{ page.image | asset_url }}" width="{{ page.image_width }}" height="{{ page.image_height }}" alt="{{ copy.apps.mywork.image_alt | escape }}" loading="lazy" decoding="async">
+      </figure>
+      <div class="mywork-feature-copy">
+        {% for feature in detail.features offset:3 %}
+        <article><h3>{{ feature.title }}</h3><p>{{ feature.text }}</p></article>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="mywork-feature-cta">
+      <p>{{ detail.try_text }}</p>
+      <div class="actions"><a class="button" href="{{ page.original_store_url }}">{{ detail.try_cta }}</a></div>
+    </div>
   </div>
 </section>
 <section id="reviews" class="section shell">
@@ -78,3 +92,4 @@ layout: default
     {% include legal-links.html app=page %}
   </div>
 </section>
+</div>
