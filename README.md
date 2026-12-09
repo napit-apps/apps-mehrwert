@@ -36,16 +36,16 @@ und lokal aufgelöst. Die CI baut auf macOS mit Ruby 3.3; sie wurde noch nicht r
 ## Inhalte pflegen
 
 - `_apps/*.md`: stabile App-ID, Sortierung, Bildmaße, optionale Icon-/Download-/Supportdaten.
-- `_i18n/de.yml`, `_i18n/en.yml`: sämtliche sichtbaren Texte einschließlich SEO, FAQ und Navigation.
+- `_i18n/de.yml`, `_i18n/en.yml`: Produkttexte, UI, SEO, FAQ und Navigation.
 - `_layouts/app.html`: gemeinsame Produktseite; Abschnitte ohne Inhalte entfallen.
 - `_includes/`: Navigation, Header, Footer und Rechtslinks.
 - `assets/scss/`: vorhandene Markenvariablen und benötigte Produkt-Komponenten.
-- `legal/`: stabile Seiten unter `/<app-id>/privacy/`, `terms/`, `support/`, `provider/`.
+- `legal/`: sprachspezifische Rechtstexte und Support-Routen mit stabilen URLs unter `/<app-id>/privacy/`, `terms/`, `support/`, `provider/`.
 
 DE/EN verwenden identische Schlüssel und Array-Strukturen. Der Build bricht bei
 Strukturabweichungen ab. Keine stillen deutschen Fallbacks auf englischen Seiten.
 Inhaltlich fehlende Dokumente erhalten einen ehrlich übersetzten Verfügbarkeitshinweis.
-Freigegebene Rechtstexte später als sprachbezogene Markdown-Dokumente einbinden;
+Rechtstexte in `legal/<app-oder-website>/<dokumenttyp>/de.md` und `en.md` pflegen;
 Originalwortlaut und Sprachkennzeichnung erhalten, keine automatischen Rechtsübersetzungen.
 
 Die App-Menüs trennen Produktlink und aufklappbares Untermenü. Native `details`
@@ -65,7 +65,7 @@ Keine pauschale Zuordnung aller Apps zur GmbH.
 3. Originalbilder unter `assets/images/apps/` ablegen. `image`, `image_width`, `image_height`
    setzen. Ein echtes App-Icon kann über `icon: /assets/images/apps/name-icon.png` ergänzt werden.
 4. Nur bestätigte `store_url` und `support_email` setzen. `unannounced: true` für reine Vorschauen.
-5. Vier kleine Rechts-Routingdateien in `legal/` nach vorhandenem Muster anlegen.
+5. Die Markdown-Dokumente und die gemeinsame Support-Seite unter `legal/<app-id>/` nach vorhandenem Muster anlegen.
 6. Build und Prüfer ausführen, beide Sprachen im Browser prüfen.
 
 Navigation, Portfolio und Rechtsübersicht werden automatisch aus der Collection erzeugt.
@@ -111,7 +111,7 @@ ist deshalb noch offen; der erfolgreiche Build ist kein Nachweis dafür.
 
 Quelle: `docs/Bubble_Website-Texte_Entwurf.md` (unverändert).
 Zusätzliche optionale Textblöcke in `apps.bubble`: `card`, `assets`, `about`,
-`gallery`, `audience`, `explanation`, `download`, `legal` und `seo_title`.
+`gallery`, `audience`, `explanation`, `download` und `seo_title`.
 Die gemeinsame App-Vorlage rendert diese nur bei vorhandenen Inhalten.
 
 - `featured: true` hebt die Portfolio-Kachel hervor.
@@ -133,8 +133,8 @@ Bei Freigabe eines Downloads muss diese Statusprüfung gezielt aktualisiert werd
 ## Datenschutzentwürfe
 
 Die drei App-Datenschutzerklärungen liegen als **nicht freigegebene Entwürfe** unter
-`_includes/privacy/de/` und `_includes/privacy/en/`. Das gemeinsame Rechtslayout bindet
-sie über `privacy_draft: true` ein. Vorhandene URLs und Sprachwechsel bleiben erhalten.
+`legal/<app-id>/privacy/{de,en}.md`. Das Front Matter legt Sprache und Permalink fest.
+Das Layout `privacy` zeigt den Entwurfshinweis aus der jeweiligen Markdown-Datei.
 Alle sechs Datenschutzseiten sind `noindex` und aus den Sitemaps ausgeschlossen.
 
 Quelle, Codebefunde und offene Freigabepunkte: [Datenschutzprüfung](docs/privacy/review.md).

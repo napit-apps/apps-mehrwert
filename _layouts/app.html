@@ -116,6 +116,6 @@ layout: default
 <div class="actions">
   <a class="button" href="mailto:{{ page.support_email | escape }}?subject={{ support_subject }}">{{ copy.common.contact_button }}</a>
 </div>
-{% else %}<p>{{ product.legal.support | default: copy.common.support_pending }}</p>{% endif %}
+{% else %}<p>{{ product.support_pending | default: copy.common.support_pending }}</p>{% endif %}
 {% include legal-links.html app=page %}</div>
 </section>

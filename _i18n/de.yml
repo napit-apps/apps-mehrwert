@@ -1,7 +1,5 @@
 ---
 common:
-  privacy_draft_title: Entwurf – nicht zur Veröffentlichung freigegeben
-  privacy_draft_notice: Diese Arbeitsfassung ist keine endgültige Datenschutzerklärung. Sie enthält ausdrücklich offene Prüfpunkte und ungeprüfte Bestandsangaben. Bitte nicht als freigegebenes Rechtsdokument oder für App-Store-Einträge verwenden.
   nav: Navigation
   apps: Apps
   app_menu: App-Untermenü
@@ -27,17 +25,9 @@ common:
   contact_text: Du hast eine Frage zur App, benötigst Unterstützung oder möchtest uns etwas mitteilen? Schreib uns einfach eine E-Mail.
   contact_button: E-Mail schreiben
   legal_intro: Dokumente und Kontaktinformationen, getrennt nach App.
-  pending: Dieses Dokument ist hier noch nicht verfügbar. Die app-spezifische Fassung
-    wird vor Veröffentlichung geprüft und ergänzt.
-  provider_pending: Die Anbieterzuordnung und vollständigen Kontaktdaten werden vor
-    Veröffentlichung geprüft. Hier liegt noch keine freigegebene Anbieterinformation
-    vor.
   support_pending: Die Kontaktadresse für diese App wird mit der Produktvorstellung
     bekannt gegeben.
   website: Diese Website
-  website_pending: Impressum und Datenschutzerklärung für diese Website werden vor
-    Veröffentlichung ergänzt. Die Anbieter der einzelnen Apps werden davon getrennt
-    ausgewiesen.
   photo: Originale Produktaufnahme; die aktuelle App-Oberfläche kann abweichen.
   new_status: Noch nicht vorgestellt
   error: Diese Seite gibt es nicht.
@@ -234,12 +224,7 @@ apps:
       status: Der Download ist hier noch nicht verfügbar. Veröffentlichungstermin
         und Bezugsweg werden noch bekannt gegeben.
       anchor: Zum Download-Status
-    legal:
-      pending: 'Noch nicht freigegeben: Für Bubble liegt hier noch kein gültiges Rechtsdokument
-        vor. Die geprüfte Fassung wird vor Veröffentlichung ergänzt.'
-      provider: 'Vorgesehener Anbieter: mehr.wert Software und IT Beratung GmbH. Die
-        Zuordnung und vollständigen Anbieterinformationen sind noch nicht freigegeben.'
-      support: Die Supportadresse für Bubble wird noch bestätigt und hier ergänzt.
+    support_pending: Die Supportadresse für Bubble wird noch bestätigt und hier ergänzt.
 
 mywork_detail:
   {

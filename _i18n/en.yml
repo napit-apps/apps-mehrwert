@@ -1,7 +1,5 @@
 ---
 common:
-  privacy_draft_title: Draft – not approved for publication
-  privacy_draft_notice: This working version is not a final privacy policy. It contains expressly unresolved review points and unverified legacy statements. Do not use it as an approved legal document or for App Store listings.
   nav: Navigation
   apps: Apps
   app_menu: App submenu
@@ -27,14 +25,8 @@ common:
   contact_text: Have a question about the app, need support or want to share something with us? Just send us an email.
   contact_button: Send an email
   legal_intro: Documents and contact details, organised by app.
-  pending: This document is not available here yet. The app-specific version will
-    be reviewed and added before publication.
-  provider_pending: The provider assignment and full contact details will be verified
-    before publication. Approved provider information is not available here yet.
   support_pending: Contact details for this app will be announced with the product.
   website: This website
-  website_pending: The legal notice and privacy policy for this website will be added
-    before publication. Providers of individual apps are listed separately.
   photo: Original product photograph; the current app interface may differ.
   new_status: Not yet announced
   error: This page could not be found.
@@ -218,12 +210,7 @@ apps:
       status: A download is not available here yet. The release date and distribution
         channel will be announced.
       anchor: Download status
-    legal:
-      pending: 'Not yet approved: no valid legal document for Bubble is available
-        here yet. A reviewed version will be added before publication.'
-      provider: 'Intended provider: mehr.wert Software und IT Beratung GmbH. The assignment
-        and full provider information have not yet been approved.'
-      support: The support address for Bubble is still to be confirmed and will be
+    support_pending: The support address for Bubble is still to be confirmed and will be
         added here.
 
 mywork_detail:

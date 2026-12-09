@@ -1,9 +1,12 @@
 {% assign copy = site.translations[site.lang] %}
 {% assign product = copy.apps[page.app_id] %}
-{% if page.app_id %}
-{% capture meta_title %}{{ product.name }} · {% if page.legal_type %}{{ copy.common[page.legal_type] }}{% else %}{{ product.category }}{% endif %} | mehr.wert Apps{% endcapture %}
-{% if page.legal_type %}{% capture meta_description %}{{ product.name }} · {{ copy.common[page.legal_type] }}. {{ copy.common.legal_description }}{% endcapture %}{% else %}{% assign meta_description = product.description %}{% endif %}
-{% unless page.legal_type %}{% if product.seo_title %}{% assign meta_title = product.seo_title %}{% endif %}{% endunless %}
+{% if page.app_id and page.title_key %}
+{% capture meta_title %}{{ product.name }} · {{ copy.common[page.title_key] }} | mehr.wert Apps{% endcapture %}
+{% capture meta_description %}{{ product.name }} · {{ copy.common[page.title_key] }}. {{ copy.common.legal_description }}{% endcapture %}
+{% elsif page.app_id %}
+{% capture product_title %}{{ product.name }} · {{ product.category }} | mehr.wert Apps{% endcapture %}
+{% assign meta_title = product.seo_title | default: product_title %}
+{% assign meta_description = product.description %}
 {% elsif page.page_type == 'home' %}
 {% assign meta_title = copy.pages.home.title | append: ' | mehr.wert Apps' %}
 {% assign meta_description = copy.pages.home.description %}

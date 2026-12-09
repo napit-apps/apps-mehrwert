@@ -1,3 +1,10 @@
-<ul class="legal-links">{% for kind in site.data.legal_types %}<li>
-<a href="{{ include.app.url | append: kind | append: '/' | localized_url }}">{{ copy.common[kind] }}</a>
-</li>{% endfor %}</ul>
+{% assign labels = site.translations[site.lang].common %}
+{% assign kinds = 'support privacy terms provider' | split: ' ' %}
+<ul class="legal-links">
+  {% for kind in kinds %}
+    <li><a href="{{ include.app.url | append: kind | append: '/' | localized_url }}">{{ labels[kind] }}</a></li>
+  {% endfor %}
+</ul>
+{% if include.back %}
+  <p><a href="{{ include.app.url | localized_url }}">← {{ site.translations[site.lang].apps[include.app.app_id].name }}</a></p>
+{% endif %}
