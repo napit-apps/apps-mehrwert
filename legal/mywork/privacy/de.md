@@ -51,6 +51,8 @@ Wenn du die optionale iCloud-Synchronisierung aktivierst, wird der App-Datenbest
 
 Für die technische Bereitstellung von iCloud verarbeitet Apple Daten im Rahmen seiner Dienste. Weitere Informationen findest du in der [Datenschutzerklärung von Apple](https://www.apple.com/de/legal/privacy/). Die Nutzung von iCloud richtet sich außerdem nach deinen Apple-Account- und iCloud-Einstellungen.
 
+Mit der Backup-Funktion von myWork kannst du den aktuellen Datenstand als XML-Datei sichern und später wiederherstellen. Eine separat gespeicherte Sicherungsdatei bleibt nach dem Entfernen der App erhalten. Du kannst sie in der Dateien-App löschen.
+
 Die iCloud-Synchronisierung ist von einer gegebenenfalls eingerichteten **Gerätesicherung** zu unterscheiden. Ob und welche App-Daten in Gerätesicherungen enthalten sind, hängt von den Einstellungen und Sicherungsfunktionen des jeweiligen Geräts ab.
 
 ## 5. Exporte und Weitergabe von Daten

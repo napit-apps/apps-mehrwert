@@ -51,6 +51,8 @@ If you enable optional iCloud synchronization, the app's data is also stored via
 
 Apple processes data as part of providing its iCloud services. For more information, see [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). Your use of iCloud is also governed by your Apple Account and iCloud settings.
 
+With the myWork backup feature, you can save a snapshot of your data as an XML file and restore it later. A separately stored backup file remains after you remove the app. You can delete it in the Files app.
+
 iCloud synchronization is separate from any **device backup** you may have enabled. Whether and which app data is included in device backups depends on your device settings and backup features.
 
 ## 5. Exports and Sharing Data
