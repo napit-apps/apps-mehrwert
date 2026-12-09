@@ -21,7 +21,11 @@ Deutschland
 
 myWork erfasst Beginn, Ende und Pausen Ihrer Arbeitszeit. Sie können eine Stoppuhr verwenden oder Zeiten von Hand eintragen. Angaben zu Jobs, Kunden, Projekten und Tags helfen Ihnen, die Zeiten zuzuordnen. Zusammen mit Ihren Sollstunden bilden die Einträge die Grundlage für Ihre Stundenübersicht.
 
-Sie entscheiden, ob Sie Urlaub, Feiertage oder Krankheitstage eintragen. myWork speichert keine Diagnosen oder medizinischen Einzelheiten. Schon die Angabe, dass Sie wegen Krankheit abwesend waren, kann ein Gesundheitsdatum sein. Das gilt auch für einen Bericht, der diesen Eintrag enthält.
+### Abwesenheiten
+
+In myWork kannst du Abwesenheiten wie Urlaub, Feiertage oder Krankheit erfassen. Dabei werden keine Diagnosen oder medizinischen Einzelheiten abgefragt. Die Einträge werden lokal auf deinem Gerät gespeichert und bei aktivierter iCloud-Synchronisierung optional über iCloud abgeglichen. Du kannst deine Einträge jederzeit selbst bearbeiten oder löschen.
+
+Schon die Angabe, dass Sie wegen Krankheit abwesend waren, kann ein Gesundheitsdatum sein. Das gilt auch für einen Bericht, der diesen Eintrag enthält.
 
 ## Ortsabhängige Zeiterfassung
 

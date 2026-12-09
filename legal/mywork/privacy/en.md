@@ -21,7 +21,11 @@ Germany
 
 myWork records the start and end of your working time and your breaks. You can use a timer or enter times manually. Jobs, clients, projects and tags help you organise your entries. Together with your target hours, these entries form the basis of your working time summary.
 
-You choose whether to record annual leave, public holidays or sick days. myWork does not store diagnoses or medical details. The fact that you were absent due to illness can itself be health data. This also applies to a report that includes the entry.
+### Absences
+
+In myWork, you can record absences such as annual leave, public holidays or sick leave. The app does not ask for diagnoses or medical details. Your entries are stored locally on your device and synced via iCloud if you enable iCloud sync. You can edit or delete your entries yourself at any time.
+
+The fact that you were absent due to illness can itself be health data. This also applies to a report that includes the entry.
 
 ## Location-based time tracking
 
