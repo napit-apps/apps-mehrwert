@@ -21,15 +21,17 @@ Germany
 
 myWork records the start and end of your working time and your breaks. You can use a timer or enter times manually. Jobs, clients, projects and tags help you organise your entries. Together with your target hours, these entries form the basis of your working time summary.
 
-You choose whether to record annual leave, public holidays or sick days. An entry marked as a sick day can reveal information about your health. This also applies to a report that includes the entry.
+You choose whether to record annual leave, public holidays or sick days. myWork does not store diagnoses or medical details. The fact that you were absent due to illness can itself be health data. This also applies to a report that includes the entry.
 
 ## Location-based time tracking
 
-If you set time tracking to start or stop automatically at a location, myWork uses your device’s location for that purpose. You can change location permissions in your device settings. For manual entries, you can enter the start and end times yourself.
+myWork uses location solely to start or stop time tracking automatically at the work locations you define. The operating system monitors these areas. It only notifies the app when you enter or leave an area. myWork does not continuously record location data or keep a history of your movements. You can change location permissions in your device settings or enter your working times manually.
 
 ## Storage, iCloud and reports
 
-Your time entries are stored on your device. If you enable optional iCloud sync, data is synchronised between your devices through Apple’s iCloud service. This lets you work with the same entries on more than one device.
+myWork stores app data on your device using Core Data. This includes your time entries and the work locations you set up. If you enable sync, this data is also stored in iCloud and synchronised between your devices.
+
+myWork itself does not transmit analytics data, diagnostic data or purchase receipts.
 
 You can use an export template to create a report from your entries. If you send it to a client, for example, the client receives the details included in that report. A file you have already shared remains with its recipient even if you later change an entry in myWork.
 
@@ -41,7 +43,6 @@ You can use the address above to request information about the processing of you
 
 ## Points to clarify before approval
 
-- Scope of location access, particularly in the background, retention of location data, and handling of sick-day entries.
-- Scope of iCloud sync, inclusion in device backups, and deletion of copies on devices and in iCloud.
-- Data flows in the released version, particularly any purchase receipts and diagnostics, the service providers involved (including the email provider), and any international transfers.
+- Inclusion in device backups and deletion of copies on devices and in iCloud.
+- Service providers involved, including the email provider, and any international transfers.
 - Legal basis for each processing activity and retention or deletion periods, including for support messages.

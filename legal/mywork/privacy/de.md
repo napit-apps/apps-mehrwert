@@ -21,15 +21,17 @@ Deutschland
 
 myWork erfasst Beginn, Ende und Pausen Ihrer Arbeitszeit. Sie können eine Stoppuhr verwenden oder Zeiten von Hand eintragen. Angaben zu Jobs, Kunden, Projekten und Tags helfen Ihnen, die Zeiten zuzuordnen. Zusammen mit Ihren Sollstunden bilden die Einträge die Grundlage für Ihre Stundenübersicht.
 
-Sie entscheiden, ob Sie Urlaub, Feiertage oder Krankheitstage eintragen. Ein als Krankheitstag gekennzeichneter Eintrag kann Auskunft über Ihre Gesundheit geben. Das gilt auch für einen Bericht, der diesen Eintrag enthält.
+Sie entscheiden, ob Sie Urlaub, Feiertage oder Krankheitstage eintragen. myWork speichert keine Diagnosen oder medizinischen Einzelheiten. Schon die Angabe, dass Sie wegen Krankheit abwesend waren, kann ein Gesundheitsdatum sein. Das gilt auch für einen Bericht, der diesen Eintrag enthält.
 
 ## Ortsabhängige Zeiterfassung
 
-Wenn Sie die Zeiterfassung an einem Ort automatisch starten oder beenden lassen, nutzt myWork dafür den Gerätestandort. Sie können die Standortberechtigung in den Systemeinstellungen Ihres Geräts ändern. Für die manuelle Zeiterfassung können Sie Beginn und Ende selbst eintragen.
+myWork verwendet den Standort ausschließlich, um die Zeiterfassung an den von Ihnen festgelegten Arbeitsorten automatisch zu starten oder zu beenden. Das Betriebssystem überwacht die festgelegten Bereiche. Es meldet der App lediglich, wenn Sie einen Bereich betreten oder verlassen. myWork zeichnet weder fortlaufend Standortdaten noch Bewegungsverläufe auf. Sie können die Standortberechtigung in den Systemeinstellungen Ihres Geräts ändern oder Ihre Zeiten von Hand eintragen.
 
 ## Speicherung, iCloud und Berichte
 
-Ihre Zeiteinträge werden auf Ihrem Gerät gespeichert. Wenn Sie die optionale iCloud-Synchronisierung aktivieren, werden Daten über Apples iCloud-Dienst zwischen Ihren Geräten abgeglichen. Dieser Abgleich dient dazu, auf mehreren Geräten mit denselben Einträgen zu arbeiten.
+myWork speichert die App-Daten auf Ihrem Gerät in Core Data. Dazu gehören die Zeiteinträge und die von Ihnen eingerichteten Arbeitsorte. Wenn Sie die Synchronisierung aktivieren, wird dieser Datenbestand auch in iCloud gespeichert und zwischen Ihren Geräten abgeglichen.
+
+myWork selbst übermittelt keine Analyse- oder Diagnosedaten und keine Kaufbelege.
 
 Mit einer Exportvorlage erstellen Sie aus Ihren Einträgen einen Bericht. Wenn Sie ihn etwa an einen Kunden senden, erhält dieser die im Bericht enthaltenen Angaben. Eine bereits weitergegebene Datei bleibt beim Empfänger, auch wenn Sie später einen Eintrag in myWork ändern.
 
@@ -41,7 +43,6 @@ Wenn Sie Marcel Russ per E-Mail kontaktieren, erhält er Ihre E-Mail-Adresse, Ih
 
 ## Vor der Freigabe noch zu klären
 
-- Umfang des Standortzugriffs, insbesondere im Hintergrund, Speicherung von Standortdaten sowie Umgang mit Krankheitseinträgen.
-- Umfang des iCloud-Abgleichs, Einbeziehung in Gerätesicherungen und Löschung von Kopien auf Geräten und in iCloud.
-- Datenflüsse der ausgelieferten Version, insbesondere etwaige Kaufbelege und Diagnosedaten, beteiligte Dienstleister einschließlich E-Mail-Anbieter sowie mögliche Drittlandübermittlungen.
+- Einbeziehung in Gerätesicherungen und Löschung von Kopien auf Geräten und in iCloud.
+- Beteiligte Dienstleister einschließlich E-Mail-Anbieter sowie mögliche Drittlandübermittlungen.
 - Rechtsgrundlagen je Verarbeitung und Aufbewahrungs- bzw. Löschfristen einschließlich Supportnachrichten.
