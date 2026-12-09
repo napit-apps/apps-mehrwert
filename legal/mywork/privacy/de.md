@@ -1,52 +1,98 @@
 ---
 layout: privacy
 languages: [de]
-noindex: true
-sitemap: false
 app_id: mywork
 title_key: privacy
 permalink: /mywork/privacy/
-draft_title: Entwurf
-draft_notice: Die fachliche und rechtliche Freigabe steht noch aus.
 ---
-## Verantwortlicher
+
+*Stand: 9. Dezember 2026*
+
+Diese Datenschutzerklärung erläutert, welche Daten bei der Nutzung von **myWork** verarbeitet werden und welche Möglichkeiten du hast, deine Daten selbst zu verwalten. myWork ist eine App zur Erfassung und Auswertung von Arbeitszeiten. Im Mittelpunkt steht die Speicherung deiner Daten auf deinen eigenen Geräten. Eine Synchronisierung über Apples iCloud ist optional.
+
+## 1. Verantwortlicher und Kontakt
 
 Marcel Russ  
 Lindachstr. 14  
 73230 Kirchheim unter Teck  
 Deutschland  
-[sag.hallo@marcelruss.de](mailto:sag.hallo@marcelruss.de)
+[E-Mail: sag.hallo@marcelruss.de](mailto:sag.hallo@marcelruss.de)
 
-## Arbeitszeiten und Abwesenheiten
+Bei Fragen zum Datenschutz oder zur App kannst du dich an diese Adresse wenden.
 
-myWork erfasst Beginn, Ende und Pausen Ihrer Arbeitszeit. Sie können eine Stoppuhr verwenden oder Zeiten von Hand eintragen. Angaben zu Jobs, Kunden, Projekten und Tags helfen Ihnen, die Zeiten zuzuordnen. Zusammen mit Ihren Sollstunden bilden die Einträge die Grundlage für Ihre Stundenübersicht.
+## 2. Welche Daten verarbeitet myWork?
+
+Du entscheidest selbst, welche Angaben du in myWork hinterlegst. Je nach Nutzung gehören dazu:
+
+- **Zeiterfassung:** Beginn und Ende von Arbeitszeiten, Pausen, Sollstunden und Zeitkonten.
+- **Organisation:** Bezeichnungen von Jobs, Kunden und Projekten, persönliche Tags, Notizen und App-Einstellungen.
+- **Abwesenheiten:** Einträge beispielsweise für Urlaub, Feiertage oder Krankheit.
+- **Arbeitsorte:** Von dir eingerichtete Bereiche für das automatische Ein- und Ausstempeln.
+
+Diese Daten werden benötigt, um die von dir gewählten Funktionen auszuführen, Arbeitszeiten auszuwerten und Übersichten oder Berichte zu erstellen.
 
 ### Abwesenheiten
 
-In myWork kannst du Abwesenheiten wie Urlaub, Feiertage oder Krankheit erfassen. Dabei werden keine Diagnosen oder medizinischen Einzelheiten abgefragt. Die Einträge werden lokal auf deinem Gerät gespeichert und bei aktivierter iCloud-Synchronisierung optional über iCloud abgeglichen. Du kannst deine Einträge jederzeit selbst bearbeiten oder löschen.
+Du kannst Abwesenheiten wie Urlaub, Feiertage oder Krankheit erfassen. myWork fragt dabei keine Diagnosen oder medizinischen Einzelheiten ab. Ein Eintrag, der eine krankheitsbedingte Abwesenheit erkennen lässt, kann dennoch eine Information über die Gesundheit enthalten. Du kannst solche Einträge jederzeit selbst ändern oder löschen.
 
-Schon die Angabe, dass Sie wegen Krankheit abwesend waren, kann ein Gesundheitsdatum sein. Das gilt auch für einen Bericht, der diesen Eintrag enthält.
+## 3. Ortsabhängige Zeiterfassung
 
-## Ortsabhängige Zeiterfassung
+Wenn du diese Funktion aktivierst und die erforderliche Standortberechtigung erteilst, kann myWork deine Zeiterfassung automatisch starten oder beenden, sobald du einen von dir festgelegten Arbeitsort betrittst oder verlässt.
 
-myWork verwendet den Standort ausschließlich, um die Zeiterfassung an den von Ihnen festgelegten Arbeitsorten automatisch zu starten oder zu beenden. Das Betriebssystem überwacht die festgelegten Bereiche. Es meldet der App lediglich, wenn Sie einen Bereich betreten oder verlassen. myWork zeichnet weder fortlaufend Standortdaten noch Bewegungsverläufe auf. Sie können die Standortberechtigung in den Systemeinstellungen Ihres Geräts ändern oder Ihre Zeiten von Hand eintragen.
+Die Überwachung der eingerichteten Bereiche übernimmt das Betriebssystem. myWork erhält eine Benachrichtigung über das Betreten oder Verlassen eines Bereichs und nutzt sie für die Zeiterfassung. **Die App zeichnet keine fortlaufenden Standortpositionen oder Bewegungsverläufe auf.** Die von dir eingerichteten Arbeitsorte werden als Teil der App-Daten gespeichert.
 
-## Speicherung, iCloud und Berichte
+Du kannst die Standortberechtigung in den Systemeinstellungen ändern oder entziehen. Die manuelle Zeiterfassung bleibt möglich.
 
-myWork speichert die App-Daten auf Ihrem Gerät in Core Data. Dazu gehören die Zeiteinträge und die von Ihnen eingerichteten Arbeitsorte. Wenn Sie die Synchronisierung aktivieren, wird dieser Datenbestand auch in iCloud gespeichert und zwischen Ihren Geräten abgeglichen.
+## 4. Speicherung auf dem Gerät und optionale iCloud-Synchronisierung
 
-myWork selbst übermittelt keine Analyse- oder Diagnosedaten und keine Kaufbelege.
+myWork speichert den App-Datenbestand lokal auf deinem Gerät in einer **Core-Data-Datenbank**. Dazu gehören die von dir erfassten Arbeitszeiten, Abwesenheiten, Arbeitsorte und Einstellungen.
 
-Mit einer Exportvorlage erstellen Sie aus Ihren Einträgen einen Bericht. Wenn Sie ihn etwa an einen Kunden senden, erhält dieser die im Bericht enthaltenen Angaben. Eine bereits weitergegebene Datei bleibt beim Empfänger, auch wenn Sie später einen Eintrag in myWork ändern.
+Wenn du die optionale iCloud-Synchronisierung aktivierst, wird der App-Datenbestand über **Apple iCloud** gespeichert und zwischen deinen entsprechend eingerichteten Geräten abgeglichen. Die Synchronisierung ist für die lokale Nutzung nicht erforderlich.
 
-## Kontakt und Ihre Rechte
+Für die technische Bereitstellung von iCloud verarbeitet Apple Daten im Rahmen seiner Dienste. Weitere Informationen findest du in der [Datenschutzerklärung von Apple](https://www.apple.com/de/legal/privacy/). Die Nutzung von iCloud richtet sich außerdem nach deinen Apple-Account- und iCloud-Einstellungen.
 
-Wenn Sie Marcel Russ per E-Mail kontaktieren, erhält er Ihre E-Mail-Adresse, Ihre Nachricht und die von Ihnen beigefügten Dateien, um Ihr Anliegen zu bearbeiten.
+Die iCloud-Synchronisierung ist von einer gegebenenfalls eingerichteten **Gerätesicherung** zu unterscheiden. Ob und welche App-Daten in Gerätesicherungen enthalten sind, hängt von den Einstellungen und Sicherungsfunktionen des jeweiligen Geräts ab.
 
-Über die oben genannte Adresse können Sie Auskunft über die Verarbeitung Ihrer personenbezogenen Daten verlangen. Unter den gesetzlichen Voraussetzungen können Sie Berichtigung, Löschung, Einschränkung der Verarbeitung oder Datenübertragbarkeit verlangen und einer Verarbeitung widersprechen. Eine erteilte Einwilligung können Sie mit Wirkung für die Zukunft widerrufen. Sie können sich bei einer Datenschutzaufsichtsbehörde beschweren.
+## 5. Exporte und Weitergabe von Daten
 
-## Vor der Freigabe noch zu klären
+Du kannst deine Einträge mit den Exportfunktionen von myWork in Berichte übernehmen und diese selbst speichern oder weitergeben. **Eine Weitergabe erfolgt durch deine Entscheidung**, beispielsweise wenn du einen Bericht per E-Mail an einen Kunden sendest. Die weitere Nutzung und Aufbewahrung einer bereits versendeten Datei liegt beim jeweiligen Empfänger; das Löschen eines Eintrags in myWork löscht solche Kopien nicht automatisch.
 
-- Einbeziehung in Gerätesicherungen und Löschung von Kopien auf Geräten und in iCloud.
-- Beteiligte Dienstleister einschließlich E-Mail-Anbieter sowie mögliche Drittlandübermittlungen.
-- Rechtsgrundlagen je Verarbeitung und Aufbewahrungs- bzw. Löschfristen einschließlich Supportnachrichten.
+Nach den Angaben zum aktuellen App-Stand betreibt myWork **keinen eigenen Dienst zur Sammlung von Nutzungsanalysen oder Diagnosedaten** und übermittelt keine Kaufbelege an den App-Anbieter. Käufe und gegebenenfalls damit zusammenhängende Datenverarbeitungen innerhalb des App Store erfolgen über Apple nach dessen eigenen Bestimmungen.
+
+## 6. Zwecke und Rechtsgrundlagen
+
+Soweit bei der Bereitstellung und Nutzung von myWork eine Verarbeitung personenbezogener Daten durch den App-Anbieter erfolgt, dient sie der Bereitstellung der von dir gewählten App-Funktionen. Soweit dafür eine Rechtsgrundlage nach der DSGVO erforderlich ist, kommt insbesondere **Art. 6 Abs. 1 lit. b DSGVO** (Erfüllung des Nutzungsverhältnisses) in Betracht.
+
+Die optionale Standortfunktion setzt deine Freigabe über die Berechtigungseinstellungen des Betriebssystems voraus. Du kannst diese Berechtigung jederzeit entziehen. Auch die iCloud-Synchronisierung wird nur genutzt, wenn du sie aktivierst.
+
+Wenn du eine Supportanfrage sendest, verarbeiten wir deine Kontaktdaten und den Nachrichteninhalt, um die Anfrage zu bearbeiten. Rechtsgrundlage ist je nach Anliegen **Art. 6 Abs. 1 lit. b DSGVO** (vertragliche Unterstützung) oder **Art. 6 Abs. 1 lit. f DSGVO** (berechtigtes Interesse an der Beantwortung von Anfragen).
+
+Die von dir selbst verwalteten lokalen App-Daten werden nicht allein durch ihre Speicherung automatisch an Marcel Russ übertragen. Das gilt auch für selbst erfasste Abwesenheitsangaben.
+
+## 7. Speicherdauer und Löschung
+
+Du kannst deine Zeiteinträge, Arbeitsorte und Abwesenheiten in der App bearbeiten oder löschen. Lokal gespeicherte Daten verbleiben grundsätzlich auf deinem Gerät, bis du sie löschst oder die App-Daten im Rahmen der Geräteverwaltung entfernst.
+
+Bei aktivierter iCloud-Synchronisierung können Daten zusätzlich in iCloud und auf weiteren verbundenen Geräten vorhanden sein. Das Löschen oder Deinstallieren der App auf einem einzelnen Gerät bedeutet deshalb **nicht zwingend**, dass sämtliche synchronisierten Daten oder Sicherungskopien ebenfalls gelöscht sind. Für die Verwaltung dieser Daten stehen dir die entsprechenden Funktionen von myWork und die iCloud- beziehungsweise Geräteeinstellungen zur Verfügung.
+
+Supportnachrichten werden nur so lange aufbewahrt, wie dies für die Bearbeitung des Anliegens oder gegebenenfalls zur Erfüllung gesetzlicher Pflichten erforderlich ist. Anschließend werden sie gelöscht, sofern keine Aufbewahrungspflicht oder ein anderer rechtlicher Grund entgegensteht.
+
+## 8. Kontaktaufnahme und Empfänger
+
+Wenn du eine E-Mail an [sag.hallo@marcelruss.de](mailto:sag.hallo@marcelruss.de) schreibst, werden deine E-Mail-Adresse, der Inhalt deiner Nachricht und gegebenenfalls von dir mitgesendete Anhänge verarbeitet. Bei der Übermittlung und Zustellung sind die beteiligten E-Mail-Dienstleister technisch eingebunden.
+
+Wenn du iCloud verwendest, ist **Apple** an der technischen Speicherung und Synchronisierung beteiligt. Wenn du selbst einen Bericht exportierst und weitergibst, bestimmst du dessen Empfänger. Eine anderweitige Übermittlung deiner in myWork erfassten Arbeitszeiten an einen vom App-Anbieter betriebenen Server erfolgt nach den Angaben zum aktuellen App-Stand nicht.
+
+Bei der Nutzung von Apple-Diensten und E-Mail-Diensten kann eine Datenverarbeitung außerhalb des Europäischen Wirtschaftsraums nicht in allen Fällen ausgeschlossen werden. Einzelheiten zur Verarbeitung über Apple findest du in dessen Datenschutzinformationen.
+
+## 9. Deine Datenschutzrechte
+
+Soweit personenbezogene Daten durch Marcel Russ als Verantwortlichen verarbeitet werden, stehen dir nach Maßgabe der gesetzlichen Voraussetzungen insbesondere die Rechte auf **Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch** zu. Eine datenschutzrechtliche Einwilligung kannst du mit Wirkung für die Zukunft widerrufen.
+
+Viele in myWork gespeicherte Daten kannst du selbst unmittelbar in der App bearbeiten oder löschen. Für Datenschutzanfragen erreichst du Marcel Russ unter [sag.hallo@marcelruss.de](mailto:sag.hallo@marcelruss.de).
+
+Außerdem hast du das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren.
+
+## 10. Änderungen dieser Datenschutzerklärung
+
+Diese Datenschutzerklärung wird angepasst, wenn sich Funktionen, Datenverarbeitungen oder rechtliche Anforderungen wesentlich ändern. Die jeweils aktuelle Fassung ist auf dieser Seite mit ihrem Standdatum veröffentlicht.
