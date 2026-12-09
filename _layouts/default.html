@@ -33,6 +33,9 @@
 <meta property="og:image:alt" content="{{ product.image_alt | default: 'mehr.wert' | escape }}">
 <meta name="theme-color" content="#251d39">{% if site.test_environment or page.noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}<link rel="icon" href="{{ '/assets/images/favicon.png' | asset_url }}">
 <link rel="stylesheet" href="{{ '/assets/scss/style.css' | asset_url }}">
+{% if page.layout == 'privacy' or page.layout == 'terms' or page.layout == 'imprint' %}
+<link rel="stylesheet" href="{{ '/assets/css/legal.css' | asset_url }}">
+{% endif %}
 <script src="{{ '/assets/js/navigation.js' | asset_url }}" defer>
 </script>
 </head>

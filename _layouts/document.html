@@ -2,6 +2,7 @@
 layout: default
 ---
 {% assign copy = site.translations[site.lang] %}
+<div class="legal-content">
 <section class="hero">
   <div class="shell">
     <p class="eyebrow">{{ copy.apps[page.app_id].name | default: copy.common.website }}</p>
@@ -11,3 +12,4 @@ layout: default
 <section class="section shell prose">
   {{ content }}
 </section>
+</div>
