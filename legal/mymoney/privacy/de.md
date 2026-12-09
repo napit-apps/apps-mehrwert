@@ -29,7 +29,7 @@ Du entscheidest, welche Einnahmen und Ausgaben du einträgst. Du kannst Buchunge
 
 ## 3. Optionale iCloud-Sicherung und Wiederherstellung
 
-Mit der Backup-Funktion kannst du eine Sicherung deines Haushaltsbuchs in Apples iCloud speichern. Bei Bedarf kannst du den gesicherten Stand wiederherstellen. myMoney bietet keine iCloud-Synchronisierung: Änderungen an deinen Buchungen werden nicht automatisch zwischen Geräten abgeglichen.
+Wenn du ein Backup erstellst, speichert myMoney alle Felder deiner Buchungen in einer XML-Datei in deiner iCloud. Bei Bedarf kannst du den gesicherten Stand wiederherstellen. myMoney bietet keine iCloud-Synchronisierung: Änderungen an deinen Buchungen werden nicht automatisch zwischen Geräten abgeglichen.
 
 Für die technische Bereitstellung von iCloud verarbeitet Apple Daten im Rahmen seiner Dienste. Weitere Informationen findest du in der [Datenschutzerklärung von Apple](https://www.apple.com/de/legal/privacy/). Die Nutzung von iCloud richtet sich außerdem nach deinen Apple-Account- und iCloud-Einstellungen.
 
@@ -45,11 +45,13 @@ Wenn du eine Supportanfrage sendest, verarbeiten wir deine Kontaktdaten und den 
 
 ## 6. Speicherdauer und Löschung
 
-Wenn du Daten aus deinem Haushaltsbuch entfernst, berücksichtige auch bereits erstellte iCloud-Sicherungen und CSV-Dateien. Eine exportierte Datei enthält den Stand zum Zeitpunkt des Exports. Das Löschen einer Buchung in myMoney entfernt keine CSV-Kopie, die du bereits weitergegeben hast.
+Deine Buchungen bleiben auf deinem Gerät, bis du sie oder die lokalen App-Daten löschst. Eine separat gespeicherte XML-Sicherung bleibt auch nach dem Löschen der App erhalten. Du kannst die Sicherungsdatei in der Dateien-App löschen. Bereits exportierte oder weitergegebene Dateien bleiben am jeweiligen Speicherort, bis sie dort gelöscht werden.
 
 Supportnachrichten werden nur so lange aufbewahrt, wie dies für die Bearbeitung des Anliegens oder gegebenenfalls zur Erfüllung gesetzlicher Pflichten erforderlich ist. Anschließend werden sie gelöscht, sofern keine Aufbewahrungspflicht oder ein anderer rechtlicher Grund entgegensteht.
 
 ## 7. Kontaktaufnahme und Empfänger
+
+myMoney übermittelt dem App-Anbieter weder deine Buchungen noch Nutzungsanalysen, Diagnosedaten oder Kaufbelege. Du entscheidest selbst, ob du eine Sicherung erstellst, eine Datei weitergibst oder den Support kontaktierst.
 
 Wenn du eine E-Mail an [sag.hallo@marcelruss.de](mailto:sag.hallo@marcelruss.de) schreibst, werden deine E-Mail-Adresse, der Inhalt deiner Nachricht und gegebenenfalls von dir mitgesendete Anhänge verarbeitet. Bei der Übermittlung und Zustellung sind die beteiligten E-Mail-Dienstleister technisch eingebunden.
 
@@ -66,9 +68,3 @@ Außerdem hast du das Recht, dich bei einer Datenschutzaufsichtsbehörde zu besc
 ## 9. Änderungen dieser Datenschutzerklärung
 
 Diese Datenschutzerklärung wird angepasst, wenn sich Funktionen, Datenverarbeitungen oder rechtliche Anforderungen wesentlich ändern. Die jeweils aktuelle Fassung ist auf dieser Seite mit ihrem Standdatum veröffentlicht.
-
-## Vor der Freigabe noch zu klären
-
-- Welche Buchungsfelder gesichert und exportiert werden, wie sich iCloud-Sicherungen löschen lassen und welche Kopien nach dem Löschen der App verbleiben.
-- Datenflüsse der ausgelieferten Version, insbesondere etwaige Kaufbelege und Diagnosedaten, beteiligte Dienstleister einschließlich E-Mail-Anbieter sowie mögliche Drittlandübermittlungen.
-- Rechtsgrundlagen je Verarbeitung und Aufbewahrungs- bzw. Löschfristen einschließlich Supportnachrichten.

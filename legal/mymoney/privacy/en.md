@@ -29,7 +29,7 @@ You decide which income and expenses to record. You can assign transactions to y
 
 ## 3. Optional iCloud Backup and Restore
 
-You can use the backup feature to save a copy of your ledger in Apple’s iCloud and restore the saved version when needed. myMoney does not offer iCloud sync: changes to your transactions are not automatically reflected on other devices.
+When you create a backup, myMoney saves all fields of your transactions in an XML file in your iCloud storage. You can restore the saved version when needed. myMoney does not offer iCloud sync: changes to your transactions are not automatically reflected on other devices.
 
 Apple processes data as part of providing its iCloud services. For more information, see [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). Your use of iCloud is also governed by your Apple Account and iCloud settings.
 
@@ -45,11 +45,13 @@ If you send a support request, we process your contact details and the content o
 
 ## 6. Retention and Deletion
 
-If you remove data from your ledger, remember any iCloud backups and CSV files you have already created. An exported file contains the data as it stood at the time of export. Deleting a transaction in myMoney does not remove a CSV copy you have already shared.
+Your transactions remain on your device until you delete them or remove the local app data. A separately stored XML backup remains available after you delete the app. You can delete the backup file in the Files app. Files you have already exported or shared remain where they were saved until they are deleted there.
 
 Support messages are retained only for as long as needed to handle the request or, where applicable, to comply with legal obligations. They are then deleted unless a retention obligation or another legal reason requires them to be kept.
 
 ## 7. Contact and Recipients
+
+myMoney does not send your transactions, usage analytics, diagnostic data or purchase receipts to the app provider. You decide whether to create a backup, share a file or contact support.
 
 If you email [sag.hallo@marcelruss.de](mailto:sag.hallo@marcelruss.de), your email address, message, and any attachments you send will be processed. The email service providers involved are technically necessary for transmitting and delivering your message.
 
@@ -66,9 +68,3 @@ You also have the right to lodge a complaint with a data protection supervisory 
 ## 9. Changes to This Privacy Policy
 
 This privacy policy will be updated if app features, data processing activities, or legal requirements change materially. The current version is published on this page together with its last-updated date.
-
-## Points to clarify before approval
-
-- Which transaction fields are backed up and exported, how iCloud backups can be deleted, and which copies remain after the app is removed.
-- Data flows in the released version, particularly any purchase receipts and diagnostics, the service providers involved (including the email provider), and any international transfers.
-- Legal basis for each processing activity and retention or deletion periods, including for support messages.
