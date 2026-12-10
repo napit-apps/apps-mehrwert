@@ -1,6 +1,7 @@
 ---
 {
   "app_id": "mymoney",
+  "terms_available": true,
   "order": 3,
   "provider_candidate": "Marcel Russ",
   "provider_verified": false,
