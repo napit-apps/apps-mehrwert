@@ -1,2 +1,2 @@
 test_environment: true
-exclude: [README.md, Gemfile, Gemfile.lock, docs, scripts, vendor, .github, CNAME]
+exclude: [deploy.sh, README.md, Gemfile, Gemfile.lock, docs, scripts, vendor, .github, CNAME]

@@ -25,5 +25,5 @@ defaults:
 sass:
   sass_dir: assets/scss
   style: compressed
-exclude: [README.md, Gemfile, Gemfile.lock, docs, scripts, vendor, .github]
+exclude: [deploy.sh, README.md, Gemfile, Gemfile.lock, docs, scripts, vendor, .github]
 test_environment: false
