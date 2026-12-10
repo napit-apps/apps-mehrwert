@@ -10,8 +10,8 @@
 <span>© {{ site.time | date: '%Y' }} mehr.wert</span>
 <nav aria-label="{{ copy.common.legal }}">
 <a href="{{ '/legal/' | localized_url }}">{{ copy.common.legal }}</a>
-<a href="{{ '/legal/imprint/' | localized_url }}">{{ copy.common.website_imprint }}</a>
-<a href="{{ '/legal/privacy/' | localized_url }}">{{ copy.common.website_privacy }}</a>
+<a href="https://mehrwert.tech/{% if site.lang == 'en' %}en/{% endif %}imprint.html">{{ copy.common.website_imprint }}</a>
+<a href="https://mehrwert.tech/{% if site.lang == 'en' %}en/{% endif %}privacy.html">{{ copy.common.website_privacy }}</a>
 <a href="https://mehrwert.tech/">mehrwert.tech ↗</a>
 </nav>
 </div>
