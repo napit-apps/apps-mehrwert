@@ -15,6 +15,7 @@
 {% endif %}
 {% assign support_url = item.url | append: 'support/' %}
 <li><a href="{{ support_url | localized_url }}"{% if page.url == support_url %} aria-current="page"{% endif %}>{{ copy.common.support }}</a></li>
+<li>{% include provider-link.html app_id=item.app_id %}</li>
 </ul>
 </details>
 </li>

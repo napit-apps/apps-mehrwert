@@ -4,8 +4,7 @@ name: Bubble
 order: 1
 featured: true
 asset_placeholders: true
-provider_candidate: mehr.wert Software und IT Beratung GmbH
-provider_verified: false
+provider_name: mehr.wert Software und IT Beratung GmbH
 # Set only when release availability and the destination are verified.
 download_url:
 support_email: kontakt@mehrwert.tech

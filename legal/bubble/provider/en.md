@@ -7,4 +7,4 @@ app_id: bubble
 title_key: provider
 permalink: /bubble/provider/
 ---
-Intended provider: mehr.wert Software und IT Beratung GmbH. The assignment and full provider information have not yet been approved.
+[Legal notice · mehr.wert Software und IT Beratung GmbH](https://mehrwert.tech/en/imprint.html)

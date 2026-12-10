@@ -5,4 +5,4 @@ app_id: mywork
 title_key: provider
 permalink: /mywork/provider/
 ---
-The provider assignment and full contact details will be verified before publication. Approved provider information is not available here yet.
+[Legal notice · Marcel Russ]({{ '/marcel-russ/impressum/' | localized_url }})
