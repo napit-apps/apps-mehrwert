@@ -6,97 +6,113 @@ sitemap: false
 app_id: bubble
 title_key: privacy
 permalink: /bubble/privacy/
-draft_title: "Entwurf – nicht zur Veröffentlichung freigegeben"
-draft_notice: "Diese Arbeitsfassung ist keine endgültige Datenschutzerklärung. Sie enthält ausdrücklich offene Prüfpunkte und ungeprüfte Bestandsangaben. Bitte nicht als freigegebenes Rechtsdokument oder für App-Store-Einträge verwenden."
 ---
-## Verantwortlicher und Prüfstand
+# Datenschutzerklärung für Bubble
 
-Verantwortlicher für Bubble ist die **mehr.wert Software und IT Beratung GmbH**, erreichbar unter **kontakt@mehrwert.tech**. **Vor Freigabe zu ergänzen:** aktuelle vollständige Postanschrift und gegebenenfalls Kontaktdaten eines Datenschutzbeauftragten. Die Privatanschrift aus der myWork-Vorlage wird nicht übernommen.
+Stand: 10. Dezember 2026
 
-Dieser Entwurf folgt der Gliederung der myWork-Vorlage. Grundlage der technischen Angaben ist der am 8. Dezember 2026 eingesehene lokale Quellcode des Projekts SafeHaven, dessen Zuordnung zu Bubble vom Inhaber bestätigt wurde. Die Übereinstimmung mit der später ausgelieferten Version und das tatsächliche Laufzeitverhalten sind noch zu prüfen.
+Diese Datenschutzerklärung beschreibt die Verarbeitung personenbezogener Daten bei der Nutzung von Bubble für macOS. Für den Besuch unserer Website gelten die dortigen Datenschutzhinweise.
 
-## Zusammenfassung der wichtigsten Punkte
+## 1. Verantwortlicher und Kontakt
 
-Bubble ist eine macOS-Systemerweiterung zur DNS-Filterung. Sie prüft angefragte Domains anhand ausgewählter Filterlisten und persönlicher Sperr- und Erlaubnislisten. Optionale Kategorien betreffen unter anderem soziale Medien und Inhalte für Erwachsene.
+mehr.wert Software und IT Beratung GmbH  
+Vertreten durch den Geschäftsführer Marcel Russ  
+Schönbergstraße 15  
+73230 Kirchheim unter Teck  
+Deutschland
 
-Der geprüfte Code enthält lokale Regelverarbeitung und Speicherung, aber auch externe DNS-Anfragen und Filterlisten-Downloads. **Bubble wird deshalb weder als vollständig lokal arbeitend noch als anonym oder protokollierungsfrei beschrieben.**
+E-Mail: [kontakt@mehrwert.tech](mailto:kontakt@mehrwert.tech)
 
-## 1. Welche Informationen werden verarbeitet?
+## 2. Das Wichtigste im Überblick
 
-Die DNS-Verarbeitung umfasst die angefragten Domainnamen und DNS-Nachrichten. Die Konfiguration enthält unter anderem gewählte Filterlisten, benutzerdefinierte Listen-URLs, eigene Sperren, Erlaubnisse, Ausnahmen und DNS-Einstellungen. Je nach Funktion können außerdem Zeitpunkte, Blockierungsgründe, Zähler und Browser-Kennungen verarbeitet werden.
+Bubble prüft Domainanfragen auf deinem Mac gegen die ausgewählten Filterregeln. Die Filterung und die Speicherung deiner Einstellungen und Statistiken erfolgen lokal. Wir betreiben keine eigenen Server für Bubble und erhalten weder deine DNS-Anfragen noch deine lokal gespeicherten Nutzungsdaten. Ein Bubble-Benutzerkonto ist nicht erforderlich. Bubble enthält keine Werbe-, Analyse- oder Crash-Reporting-Dienste und synchronisiert seine App-Daten nicht über einen eigenen Cloud-Dienst.
 
-Domainnamen und eigene Listen können Rückschlüsse auf Interessen oder Aktivitäten zulassen. Der pauschale Ausschluss sensibler Informationen aus der myWork-Vorlage wird daher nicht übernommen.
+Für die Auflösung nicht blockierter Domains, den Download von Filterlisten und die Abwicklung von Käufen werden jedoch externe Dienste kontaktiert. Dabei entstehen die nachfolgend beschriebenen Datenübermittlungen.
 
-### Technisch notwendige Berechtigungen
+## 3. Lokale Verarbeitung und Speicherdauer
 
-Die geprüfte macOS-Konfiguration sieht die Installation einer Systemerweiterung, DNS-Proxy-/Netzwerkfilter-Funktionen, ausgehenden Netzwerkzugriff und einen gemeinsamen Datenbereich von App und Erweiterung vor. Die erforderlichen Freigaben und ihre Folgen sind für den konkreten Vertriebsweg noch abschließend zu dokumentieren. Betriebssystemfreigaben sind nicht automatisch eine datenschutzrechtliche Einwilligung.
+Bubble verarbeitet auf deinem Gerät die angefragten Domainnamen, um zulässige Anfragen weiterzuleiten und Treffer in deinen Filterlisten zu blockieren. Website-Inhalte werden für diese Prüfung nicht benötigt.
 
-## 2. Zu welchen Zwecken werden Informationen verarbeitet?
+Folgende Daten bleiben auf deinem Mac:
 
-Die Verarbeitung dient der Anwendung der ausgewählten Domainregeln, der DNS-Auflösung, dem Laden und Aktualisieren von Filterlisten sowie der Anzeige von Filterergebnissen und Betriebszuständen. Der Code enthält außerdem Diagnosefunktionen und eine optionale Sperre für Änderungen an Einstellungen.
+| Daten | Zweck und Speicherdauer |
+| --- | --- |
+| Einstellungen, eigene Regeln, Freigaben, Filterlisten und deren Quellen | Bereitstellung der gewählten Filterung; bis zur Änderung oder Löschung. Heruntergeladene Listen werden bei Aktualisierung ersetzt und beim Entfernen der Liste gelöscht. |
+| Anzahl erlaubter und blockierter Anfragen je Tag | Lokale Statistik für die letzten 30 Tage; ältere Tageswerte werden verworfen. Die Tageswerte enthalten keine Domainnamen. |
+| Kurzzeitstatistiken | Zähler für ein gleitendes Zeitfenster von 15 Minuten, ausschließlich im Arbeitsspeicher. |
+| Zuletzt blockierte Domains mit Zeitpunkt | Höchstens 200 Einträge im Arbeitsspeicher; ältere Einträge werden ersetzt. Bei Neustart des Filters wird diese Liste gelöscht. |
+| Hinweise auf Umgehungsversuche durch Browser | Höchstens 100 Ereignisse mit Browserkennung und Zeitpunkt im Arbeitsspeicher; Löschung beim Neustart des Filters. Verbindungsinhalte werden nicht gespeichert. |
+| PIN-Schutz, sofern eingerichtet | Ein kryptografischer Prüfwert der PIN sowie Angaben zu Fehlversuchen und Sperrzeiten. Die PIN selbst wird nicht gespeichert. Der Prüfwert wird beim Entfernen der PIN oder bei der Deinstallation über die App gelöscht. |
+| Testzeitraum und Nutzungsberechtigung | Beginn des Testzeitraums und Gültigkeitsdatum der Freischaltung. Das Datum des Testbeginns bleibt im macOS-Schlüsselbund auch nach einer Deinstallation erhalten, damit eine Neuinstallation keinen neuen Testzeitraum auslöst. |
 
-Bei einer Support-E-Mail werden die mitgeteilten Kontaktdaten und Nachrichteninhalte zur Bearbeitung bereitgestellt. **Offen:** vollständige Zweckzuordnung, Supportdienstleister, Zugriffsberechtigte und mögliche weitere Verarbeitung in der ausgelieferten Version.
+Die Statistiken können innerhalb der App auf dem jeweiligen Gerät angezeigt werden. Eine Fernüberwachung oder Übermittlung an uns findet nicht statt.
 
-## 3. Auf welcher Rechtsgrundlage erfolgt die Verarbeitung?
+Bubble schreibt außerdem technische Status- und Fehlermeldungen in das lokale macOS-Systemprotokoll. Dessen Aufbewahrung und Löschung werden von macOS verwaltet. Nur bei aktivierter Debug-Protokollierung werden auch Domainnamen protokolliert. Diese sind als privat gekennzeichnet und werden von macOS normalerweise unkenntlich gemacht; spezielle Entwicklerkonfigurationen können diese Schutzfunktion verändern. Protokolle werden nicht automatisch an uns gesendet.
 
-**Vor Freigabe festzulegen:** Rechtsgrundlagen und Verantwortlichkeiten für App-Betrieb, DNS-Weiterleitung, Listenabrufe, Diagnosen, mögliche Kauf-/Abonnementabwicklung und Support. Dabei sind Vertragsbezug, gegebenenfalls berechtigte Interessen samt Abwägung und gegebenenfalls erforderliche Einwilligungen getrennt zu prüfen. Der Entwurf behauptet keine pauschale Einwilligung durch Installation oder Nutzung.
+**Löschung:** Einzelne Einstellungen und Regeln kannst du in der App ändern oder entfernen. Verwende zur Deinstallation zunächst die Deinstallationsfunktion der App und entferne anschließend die App. macOS löscht dabei nicht automatisch sämtliche Datencontainer. Einstellungen, Filterlisten, Tagesstatistiken und das Gültigkeitsdatum können zurückbleiben und müssen gegebenenfalls manuell entfernt werden. Auch das Datum des Testbeginns im Schlüsselbund und von macOS verwaltete Systemprotokolle werden durch das Entfernen der App nicht automatisch gelöscht. Bei Fragen zur vollständigen Entfernung erreichst du uns unter der oben genannten E-Mail-Adresse.
 
-## 4. Wann und mit wem werden Informationen geteilt?
+## 4. DNS-Dienste
 
-### DNS-Dienste
+Nicht lokal blockierte Domainanfragen werden zur Namensauflösung an den ausgewählten DNS-Dienst übermittelt. Standardmäßig ist dies **Quad9**. Die Verbindung erfolgt verschlüsselt über DNS-over-HTTPS oder DNS-over-TLS. Der DNS-Anbieter erhält dabei insbesondere den angefragten Domainnamen und die für die Verbindung erforderliche öffentliche IP-Adresse. Die Verschlüsselung schützt den Übertragungsweg; sie verbirgt die Anfrage nicht vor dem DNS-Anbieter.
 
-Der geprüfte Code leitet nicht blockierte bzw. ausgenommene DNS-Anfragen an einen Resolver weiter. Vorgesehen sind DNS-over-HTTPS, DNS-over-TLS und Systemresolver. Der Anbieterkatalog enthält Quad9, Cloudflare und Mullvad sowie die Möglichkeit eigener Endpunkte; die Ausgangskonfiguration verwendet DNS-over-HTTPS mit Quad9.
+Die App enthält außerdem Voreinstellungen für Cloudflare und Mullvad. Mullvad hat die Einstellung seines öffentlichen DNS-Dienstes zum 2. November 2026 bekanntgegeben; eine noch angezeigte Voreinstellung bedeutet daher keine Verfügbarkeit dieses Dienstes. Du kannst auch einen eigenen DNS-over-HTTPS-Dienst oder den Systemstandard verwenden. Maßgeblich sind der tatsächlich verwendete Dienst sowie dessen Datenschutzinformationen:
 
-Der Code enthält einen Ausweichpfad zwischen verschlüsseltem DNS-Dienst und Systemresolver. Systemresolver-Anfragen werden über DNS auf Port 53 gesendet und sind nicht durch DNS-over-HTTPS oder DNS-over-TLS geschützt. Die tatsächlich gewählten Einstellungen und Fehlerfälle beeinflussen somit Empfänger und Übertragungsweg. Resolver können die empfangenen DNS-Anfragen und Verbindungsdaten verarbeiten. Verschlüsselte Übertragung bedeutet keine Anonymität gegenüber dem empfangenden Dienst.
+- [Quad9: Datenschutzinformationen](https://quad9.net/privacy/policy/)
+- [Cloudflare: Datenschutz für den öffentlichen DNS-Resolver](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/)
+- [Mullvad: Informationen zum öffentlichen DNS-Dienst](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls)
 
-### Filterlisten
+Für lokale und VPN-bezogene Namen, bestimmte Netzwerkausnahmen sowie die Erkennung von WLAN-Anmeldeseiten nutzt Bubble den DNS-Server des jeweiligen Netzwerks. Diese Anfragen erfolgen unverschlüsselt. Im Modus „Systemstandard“ gilt dies für sämtliche weitergeleiteten DNS-Anfragen. Empfänger ist dann der vom Betriebssystem beziehungsweise Netzwerk bereitgestellte DNS-Dienst.
 
-Aktivierte Listen werden über HTTPS heruntergeladen. Die geprüften Quellen umfassen pgl.yoyo.org, raw.githubusercontent.com und teilweise einen Spiegel auf gitlab.com. Bei eigenen Listen bestimmt die eingegebene URL weitere Empfänger. Listenanbieter bzw. Hostingdienste erhalten beim Abruf technisch erforderliche Verbindungsdaten; deren konkrete Protokollierung und Speicherdauer wurden nicht geprüft.
+Wir erhalten diese Anfragen nicht. Über die weitere Verarbeitung und Speicherdauer bei den DNS-Anbietern informieren deren jeweilige Datenschutzbestimmungen.
 
-### Weitere Dienste
+## 5. Download und Aktualisierung von Filterlisten
 
-Der Quellcode enthält StoreKit-Komponenten zur Prüfung von Kauf-/Abonnementberechtigungen. Ob diese im endgültigen Vertriebsmodell genutzt werden, ist offen. Auch E-Mail-Anbieter und mögliche Diagnoseübermittlungen sind zu erfassen.
+Bubble lädt ausschließlich aktivierte Filterlisten herunter. Die Standardlisten stammen von Peter Lowe und HaGeZi. Weitere auswählbare Listen stammen unter anderem von Sinfonietta. Downloads erfolgen über `pgl.yoyo.org` und GitHub (`raw.githubusercontent.com`); bei Ausfall der GitHub-Quelle kann für HaGeZi-Listen GitLab (`gitlab.com`) als Ersatzquelle verwendet werden. Bei eigenen Listen werden die von dir eingetragenen Adressen aufgerufen.
 
-**Vor Freigabe zu ergänzen:** rechtliche Identität und Rolle der tatsächlich eingesetzten Empfänger, Datenschutzinformationen, Empfängerländer, Auftragsverarbeitung sowie gegebenenfalls Drittlandübermittlungen und Garantien. Aus dem Quellcode lässt sich keine pauschale Zusage über das Verhalten Dritter ableiten.
+Die jeweiligen Anbieter erhalten technisch bedingt deine öffentliche IP-Adresse und Verbindungsdaten, insbesondere den Zeitpunkt und die angeforderte Listenadresse. Aus der Listenadresse kann die ausgewählte Filterkategorie hervorgehen. Deine lokalen Statistiken, eigenen Sperrregeln und besuchten Domains werden beim Listenabruf nicht mitgesendet.
 
-## 5. Wie lange werden Informationen gespeichert oder protokolliert?
+Für die serverseitige Verarbeitung und Aufbewahrung von Zugriffsprotokollen sind die jeweiligen Anbieter verantwortlich. Weitere Informationen findest du bei [Peter Lowe](https://pgl.yoyo.org/), in der [Datenschutzerklärung von GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) und in der [Datenschutzerklärung von GitLab](https://about.gitlab.com/privacy/). Bei selbst hinzugefügten Quellen gelten die Informationen des jeweiligen Betreibers.
 
-Der geprüfte Code speichert Konfiguration und aufbereitete Filterlisten im gemeinsamen Datenbereich auf dem Mac. Für die Blockierungsanzeige gibt es einen Arbeitsspeicher-Puffer mit bis zu 200 Ereignissen; diese enthalten Zeitpunkt, Domain und Blockierungsquelle. Statistische Zähler werden in einem gleitenden 15-Minuten-Fenster geführt. Diese konkreten Puffer sind nach dem eingesehenen Code flüchtig, nicht jedoch sämtliche App-Daten.
+## 6. App Store, Käufe und Abonnements
 
-Zusätzlich existieren Betriebssystemprotokolle. Bei aktivierter Debug-Protokollierung können Entscheidungen mit Domainbezug geloggt werden; Domainwerte sind im Code als privat markiert. Diese Markierung ist keine Garantie, dass Diagnosen oder Aufzeichnungen unter allen Systemeinstellungen anonym bleiben. Die genaue Aufbewahrung, Zugriffsmöglichkeit und mögliche Weitergabe von Systemprotokollen ist noch zu prüfen.
+Download, Käufe und Abonnements werden über den Mac App Store und Apple abgewickelt. Apple verarbeitet dabei insbesondere die für dein Apple-Konto, die Zahlung und die Kaufabwicklung erforderlichen Daten in eigener Verantwortung.
 
-**Offen:** Löschung von Konfiguration, Listen, Kaufstatus, optionalem Sperrstatus, Exporten oder Supportdaten; Verhalten bei Deinstallation; Auswirkungen von Gerätesicherungen. Die Puffergrößen ersetzen kein vollständiges Löschkonzept.
+Bubble prüft die Nutzungsberechtigung über Apples StoreKit direkt in der App und speichert lokal das erforderliche Gültigkeitsdatum. Personenbezogene Abodaten werden hierbei nicht an mehr.wert übertragen. Wir erhalten darüber insbesondere keine Zahlungsdaten oder Apple-Kontozugangsdaten.
 
-## 6. Wie werden Informationen geschützt?
+Weitere Informationen: [Datenschutzrichtlinie von Apple](https://www.apple.com/legal/privacy/de-ww/).
 
-Im Code sind unter anderem HTTPS-Listenabrufe, verschlüsselte DNS-Übertragungsoptionen, App-Sandbox-Berechtigungen und lokale Zugriffsbeschränkungen vorgesehen. Daraus folgt keine vollständige Sicherheitsgarantie. Insbesondere sind Ausweichwege zum Systemresolver, Diagnoseaufzeichnungen, tatsächlich signierte Berechtigungen und Zugriffsschutz in der ausgelieferten App zu prüfen.
+## 7. Support per E-Mail
 
-Es wird keine rein lokale Verarbeitung, vollständige Anonymität, durchgängige Verschlüsselung aller Vorgänge oder umfassender Schutz vor sämtlichen Gefahren zugesichert.
+Wenn du uns kontaktierst, verarbeiten wir deine E-Mail-Adresse, den Inhalt deiner Nachricht und gegebenenfalls freiwillig übermittelte Anhänge zur Bearbeitung deiner Anfrage. Bubble fügt nicht automatisch Diagnoseprotokolle hinzu.
 
-## 7. Welche Datenschutzrechte bestehen?
+Unser E-Mail-Postfach wird von der STRATO GmbH, Deutschland, bereitgestellt. STRATO verarbeitet die E-Mails als Hostingdienstleister in unserem Auftrag. Weitere Informationen: [STRATO-Datenschutzhinweise](https://www.strato.de/datenschutz/).
 
-Soweit die DSGVO anwendbar ist, können unter den jeweiligen gesetzlichen Voraussetzungen Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch bestehen. Eine Einwilligung kann mit Wirkung für die Zukunft widerrufen werden; die vorherige rechtmäßige Verarbeitung bleibt davon unberührt. Es besteht außerdem ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde.
+Wir löschen Supportanfragen nach Abschluss des Falls. Soweit einzelne Inhalte gesetzlichen Aufbewahrungspflichten unterliegen, bewahren wir diese für die gesetzlich vorgeschriebene Dauer auf und löschen sie anschließend.
 
-Anfragen richten Sie an **kontakt@mehrwert.tech**. **Offen:** zuständige Aufsichtsbehörde und Verfahren für Daten, die ausschließlich auf dem Gerät oder bei eigenständig verantwortlichen DNS-/Listenanbietern vorliegen.
+## 8. Zwecke und Rechtsgrundlagen
 
-## 8. Tracking und Do-Not-Track
+Soweit bei der Bereitstellung der Filterung, der gewählten DNS-Auflösung, dem Bezug aktivierter Filterlisten sowie der Prüfung von Testzeitraum und Abonnement personenbezogene Daten verarbeitet werden, dient dies der Erfüllung des Nutzungsvertrags nach Art. 6 Abs. 1 lit. b DSGVO. Ohne die hierfür erforderlichen Daten können die betreffenden Funktionen nicht bereitgestellt werden.
 
-Das Filtern bekannter Tracking-Domains ist von einer möglichen Datenerhebung durch die App selbst zu unterscheiden. Die Prüfung einzelner Quellcodebereiche ist kein vollständiger Nachweis für das Fehlen von Telemetrie, Analyse-SDKs, Crash-Berichten oder sonstigen Übermittlungen. Die vollständige Release-Version einschließlich Abhängigkeiten und Diagnoseoptionen ist zu prüfen. Es wird keine allgemeine Unterstützung eines DNT-Signals behauptet.
+Technische Fehlerdiagnose und Schutz vor missbräuchlicher wiederholter Nutzung des Testzeitraums dienen unseren berechtigten Interessen an einem sicheren, funktionsfähigen und wirtschaftlichen App-Betrieb nach Art. 6 Abs. 1 lit. f DSGVO.
 
-## 9. Weitere regionale Datenschutzrechte
+Supportanfragen mit Vertragsbezug bearbeiten wir nach Art. 6 Abs. 1 lit. b DSGVO, sonstige Anfragen aufgrund unseres berechtigten Interesses an ihrer Beantwortung nach Art. 6 Abs. 1 lit. f DSGVO. Gesetzlich erforderliche Aufbewahrung erfolgt nach Art. 6 Abs. 1 lit. c DSGVO.
 
-Anwendungsbereich und zusätzliche Pflichten außerhalb der EU sind vor Veröffentlichung anhand der tatsächlichen Vertriebsgebiete zu bestimmen. Die internationalen Standardpassagen aus der myWork-Vorlage werden nicht pauschal übernommen.
+Die Speicherung und der Zugriff auf Informationen auf deinem Gerät erfolgen, soweit sie für die ausdrücklich gewünschten App-Funktionen unbedingt erforderlich sind, auf Grundlage von § 25 Abs. 2 Nr. 2 TDDDG.
 
-## 10. Aktualisierung dieser Erklärung
+## 9. Verarbeitung außerhalb der EU und des EWR
 
-Diese Fassung ist ein nicht freigegebener Entwurf vom 8. Dezember 2026. Vor Veröffentlichung sind App-Version, Datenflüsse und Rechtsprüfung abzugleichen. Erst eine gesondert freigegebene Fassung darf als endgültige Erklärung verwendet werden.
+Bei den direkten Verbindungen zu DNS-, Filterlisten- und App-Store-Anbietern kann eine Verarbeitung außerhalb der EU beziehungsweise des Europäischen Wirtschaftsraums stattfinden, insbesondere in der Schweiz und den USA. Quad9 hat seinen Sitz in der Schweiz; für die Schweiz besteht ein Angemessenheitsbeschluss der Europäischen Kommission.
 
-## 11. Kontakt
+GitHub und GitLab erläutern in den oben verlinkten Datenschutzerklärungen ihre Nutzung des EU-US Data Privacy Framework und von EU-Standardvertragsklauseln für internationale Übermittlungen. Informationen zu Verarbeitungsorten, einschlägigen Garantien und den Möglichkeiten, diese einzusehen oder anzufordern, findest du in den verlinkten Datenschutzinformationen der jeweiligen Anbieter. Bei selbst gewählten DNS-Diensten oder Filterlistenquellen hängen Empfänger und Verarbeitungsorte von deiner Auswahl ab.
 
-**mehr.wert Software und IT Beratung GmbH**  
-E-Mail: **kontakt@mehrwert.tech**  
-Die vollständige aktuelle Postanschrift ist vor Freigabe zu ergänzen.
+## 10. Deine Rechte
 
-## 12. Daten überprüfen, ändern oder löschen
+Unter den gesetzlichen Voraussetzungen hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit. Soweit eine Verarbeitung auf einer Einwilligung beruht, kannst du diese jederzeit mit Wirkung für die Zukunft widerrufen.
 
-Eigene Sperren, Erlaubnisse und Listenauswahl sind Teil der App-Konfiguration. Die genauen Bedienwege zum Ändern, Zurücksetzen und Löschen aller gespeicherten Daten müssen anhand der Release-Version beschrieben werden. Für weitergehende Anfragen verwenden Sie die genannte Kontaktadresse. Eine vollständige Löschung auch bei DNS-, Listen- oder E-Mail-Anbietern durch Deinstallation wird nicht behauptet.
+**Bei einer Verarbeitung auf Grundlage berechtigter Interessen kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, Widerspruch einlegen.**
+
+Für die Ausübung deiner Rechte erreichst du uns unter [kontakt@mehrwert.tech](mailto:kontakt@mehrwert.tech). Auf ausschließlich lokal gespeicherte App-Daten haben wir keinen Zugriff; diese kannst du auf deinem Gerät verwalten und löschen. Für Datenverarbeitungen in eigener Verantwortung externer Anbieter kannst du dich auch unmittelbar an diese wenden.
+
+Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, insbesondere an deinem Aufenthaltsort, deinem Arbeitsplatz oder am Ort des vermuteten Verstoßes. Für uns zuständig ist der [Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg](https://www.baden-wuerttemberg.datenschutz.de/beschwerde/).
+
+Eine automatisierte Entscheidungsfindung einschließlich Profiling im Sinne von Art. 22 DSGVO findet durch uns nicht statt.
