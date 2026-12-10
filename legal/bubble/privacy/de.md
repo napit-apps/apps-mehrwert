@@ -55,11 +55,10 @@ Bubble schreibt außerdem technische Status- und Fehlermeldungen in das lokale m
 
 Nicht lokal blockierte Domainanfragen werden zur Namensauflösung an den ausgewählten DNS-Dienst übermittelt. Standardmäßig ist dies **Quad9**. Die Verbindung erfolgt verschlüsselt über DNS-over-HTTPS oder DNS-over-TLS. Der DNS-Anbieter erhält dabei insbesondere den angefragten Domainnamen und die für die Verbindung erforderliche öffentliche IP-Adresse. Die Verschlüsselung schützt den Übertragungsweg; sie verbirgt die Anfrage nicht vor dem DNS-Anbieter.
 
-Die App enthält außerdem Voreinstellungen für Cloudflare und Mullvad. Mullvad hat die Einstellung seines öffentlichen DNS-Dienstes zum 2. November 2026 bekanntgegeben; eine noch angezeigte Voreinstellung bedeutet daher keine Verfügbarkeit dieses Dienstes. Du kannst auch einen eigenen DNS-over-HTTPS-Dienst oder den Systemstandard verwenden. Maßgeblich sind der tatsächlich verwendete Dienst sowie dessen Datenschutzinformationen:
+Die App enthält außerdem eine Voreinstellung für Cloudflare. Du kannst auch einen eigenen DNS-over-HTTPS-Dienst oder den Systemstandard verwenden. Maßgeblich sind der tatsächlich verwendete Dienst sowie dessen Datenschutzinformationen:
 
 - [Quad9: Datenschutzinformationen](https://quad9.net/privacy/policy/)
 - [Cloudflare: Datenschutz für den öffentlichen DNS-Resolver](https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/)
-- [Mullvad: Informationen zum öffentlichen DNS-Dienst](https://mullvad.net/en/help/dns-over-https-and-dns-over-tls)
 
 Für lokale und VPN-bezogene Namen, bestimmte Netzwerkausnahmen sowie die Erkennung von WLAN-Anmeldeseiten nutzt Bubble den DNS-Server des jeweiligen Netzwerks. Diese Anfragen erfolgen unverschlüsselt. Im Modus „Systemstandard“ gilt dies für sämtliche weitergeleiteten DNS-Anfragen. Empfänger ist dann der vom Betriebssystem beziehungsweise Netzwerk bereitgestellte DNS-Dienst.
 
