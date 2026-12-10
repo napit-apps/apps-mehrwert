@@ -8,39 +8,27 @@ if [[ $(git branch --show-current) != main || -n $(git status --porcelain) ]]; t
 fi
 
 source_commit=$(git rev-parse --short HEAD)
-tmp=$(mktemp -d)
-# Resolve the path even when TMPDIR is relative.
-tmp=$(cd "$tmp" && pwd -P)
-target="$tmp/deployment"
-cleanup() {
-  if [[ -f "$target/.git" ]]; then
-    git worktree remove --force "$target"
+build=$(mktemp -d)
+trap 'rm -rf -- "$build"' EXIT
+JEKYLL_ENV=production bundle exec jekyll build --config _config.yml --destination "$build"
+test -s "$build/index.html" && test -s "$build/en/index.html" || exit 1
+cmp CNAME "$build/CNAME"
+touch "$build/.nojekyll"
+
+read -r -p "Stand $source_commit veröffentlichen? [ja/Nein] " answer
+[[ "$answer" == ja || "$answer" == yes ]] || exit 0
+
+# Read this block before switching: deployment does not contain this script.
+{
+  git switch --no-overwrite-ignore deployment
+  trap 'git switch --no-overwrite-ignore main; rm -rf -- "$build"' EXIT
+  git pull --ff-only origin deployment
+  git rm -rq --ignore-unmatch -- .
+  cp -R "$build/." .
+  # Stage exactly the build, excluding local folders such as docs/ or vendor/.
+  git --work-tree="$build" add -f -A
+  if ! git diff --cached --quiet; then
+    git commit -m "Publish site from $source_commit"
   fi
-  rm -rf -- "$tmp"
+  git push origin deployment
 }
-trap cleanup EXIT
-
-JEKYLL_ENV=production bundle exec jekyll build --config _config.yml --destination "$tmp/site"
-test -s "$tmp/site/index.html"
-test -s "$tmp/site/en/index.html"
-cmp CNAME "$tmp/site/CNAME"
-touch "$tmp/site/.nojekyll"
-
-git fetch origin deployment
-remote_commit=$(git rev-parse FETCH_HEAD)
-git worktree add "$target" deployment
-git -C "$target" merge --ff-only "$remote_commit"
-rsync -a --delete --exclude='/.git' "$tmp/site/" "$target/"
-git -C "$target" add -f -A
-git -C "$target" diff --cached --stat
-
-read -r -p "Stand $source_commit auf origin/deployment veröffentlichen? [ja/Nein] " answer
-case "$answer" in
-  ja|yes)
-    if ! git -C "$target" diff --cached --quiet; then
-      git -C "$target" commit -m "Publish site from $source_commit"
-    fi
-    git -C "$target" push origin HEAD:refs/heads/deployment
-    ;;
-  *) echo "Veröffentlichung abgebrochen." ;;
-esac

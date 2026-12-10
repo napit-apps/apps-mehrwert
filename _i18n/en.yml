@@ -1,6 +1,6 @@
 ---
 common:
-  nav: Navigation
+  nav: Menu
   apps: Apps
   app_menu: App submenu
   product_overview: Overview
