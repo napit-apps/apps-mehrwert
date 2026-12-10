@@ -8,8 +8,6 @@ noindex: true
 sitemap: false
 ---
 
-# Terms of Use for myMoney
-
 *Last updated: December 10, 2026*
 
 ## 1. Provider and scope

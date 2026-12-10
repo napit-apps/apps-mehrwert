@@ -8,8 +8,6 @@ noindex: true
 sitemap: false
 ---
 
-# Nutzungsbedingungen für myWork
-
 *Stand: 10. Dezember 2026*
 
 ## 1. Anbieter und Geltungsbereich

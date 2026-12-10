@@ -6,8 +6,6 @@ title_key: privacy
 permalink: /mymoney/privacy/
 ---
 
-# Privacy Policy for myMoney
-
 *Last updated: December 10, 2026*
 
 This privacy policy explains what data is processed when you use **myMoney** and how you can manage it. With myMoney, you record and organise your income and expenses. Your entries are stored on your device. Backing them up to iCloud is optional.

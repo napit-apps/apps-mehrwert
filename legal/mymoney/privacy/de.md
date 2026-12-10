@@ -6,7 +6,6 @@ title_key: privacy
 permalink: /mymoney/privacy/
 ---
 
-# Datenschutzerklärung für myMoney
 
 *Stand: 10. Dezember 2026*
 
