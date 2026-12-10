@@ -1,2 +1,0 @@
-test_environment: true
-exclude: [README.md, Gemfile, Gemfile.lock, docs, scripts, vendor, .github, CNAME]

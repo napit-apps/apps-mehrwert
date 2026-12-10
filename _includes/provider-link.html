@@ -1,5 +1,0 @@
-{% if include.app_id == 'bubble' %}
-  <a href="https://mehrwert.tech/{% if site.lang == 'en' %}en/{% endif %}imprint.html">{{ site.translations[site.lang].common.provider }}</a>
-{% else %}
-  <a href="{{ '/marcel-russ/impressum/' | localized_url }}">{{ site.translations[site.lang].common.provider }}</a>
-{% endif %}
