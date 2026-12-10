@@ -192,102 +192,146 @@
 </section>
 <section class="section shell prose">
   
-  <aside class="privacy-draft" aria-label="Draft – not approved for publication">
-    <h2>Draft – not approved for publication</h2>
-    <p>This working version is not a final privacy policy. It contains expressly unresolved review points and unverified legacy statements. Do not use it as an approved legal document or for App Store listings.</p>
-  </aside>
-  <div class="privacy-document"><h2 id="controller-and-review-status">Controller and review status</h2>
+  <h1 id="privacy-policy-for-bubble">Privacy Policy for Bubble</h1>
 
-<p>The controller for Bubble is <strong>mehr.wert Software und IT Beratung GmbH</strong>, contact <strong>kontakt@mehrwert.tech</strong>. <strong>To complete before approval:</strong> the full current postal address and, where applicable, data protection officer contact details. The personal address in the myWork source is not reused.</p>
+<p>Last updated: December 10, 2026</p>
 
-<p>This draft follows the structure of the myWork notice. Technical observations are based on the local SafeHaven source code inspected on 8 December 2026; the owner confirmed that this is Bubble’s code. Its correspondence to the eventual shipped version and actual runtime behaviour still require verification.</p>
+<p>This privacy policy describes how personal data is processed when you use Bubble for macOS. The privacy notice on our website applies when you visit the website.</p>
 
-<h2 id="summary-of-key-points">Summary of key points</h2>
+<h2 id="1-data-controller-and-contact">1. Data controller and contact</h2>
 
-<p>Bubble is a macOS system extension for DNS filtering. It checks requested domains against selected filter lists and personal blocklists and allowlists. Optional categories include social media and adult content.</p>
+<p>mehr.wert Software und IT Beratung GmbH<br />
+Represented by its managing director, Marcel Russ<br />
+Schönbergstraße 15<br />
+73230 Kirchheim unter Teck<br />
+Germany</p>
 
-<p>The inspected code contains local rule processing and storage, but also external DNS requests and filter-list downloads. <strong>Bubble is therefore not described as entirely local, anonymous or free of logging.</strong></p>
+<p>Email: <a href="mailto:kontakt@mehrwert.tech">kontakt@mehrwert.tech</a></p>
 
-<h2 id="1-what-information-is-processed">1. What information is processed?</h2>
+<h2 id="2-at-a-glance">2. At a glance</h2>
 
-<p>DNS processing involves requested domain names and DNS messages. Configuration includes selected filter lists, custom list URLs, personal blocking rules, allowed domains, exceptions and DNS settings. Depending on the feature, timestamps, blocking reasons, counters and browser identifiers may also be processed.</p>
+<p>Bubble checks domain queries on your Mac against the filter rules you select. Filtering takes place locally, and your settings and statistics are stored locally. We do not operate our own servers for Bubble or receive your DNS queries or locally stored usage data. You do not need a Bubble account. Bubble contains no advertising, analytics or crash-reporting services and does not sync its app data through a cloud service of its own.</p>
 
-<p>Domains and personal lists may reveal interests or activities. The myWork source’s blanket exclusion of sensitive information is therefore not adopted.</p>
+<p>External services are contacted to resolve domains that are not blocked, download filter lists and process purchases. The resulting data transfers are described below.</p>
 
-<h3 id="technically-required-permissions">Technically required permissions</h3>
+<h2 id="3-local-processing-and-retention">3. Local processing and retention</h2>
 
-<p>The inspected macOS configuration provides for system extension installation, DNS proxy/network filtering, outgoing network access and a shared container for the app and extension. Required approvals and their consequences must be documented for the actual distribution method. Operating system permissions do not automatically constitute consent under data protection law.</p>
+<p>Bubble processes the requested domain names on your device to forward permitted queries and block those that match your filter lists. Website content is not needed for this check.</p>
 
-<h2 id="2-why-is-information-processed">2. Why is information processed?</h2>
+<p>The following data stays on your Mac:</p>
 
-<p>Processing supports selected domain rules, DNS resolution, downloading and updating filter lists, and displaying filtering results and operational status. The code also includes diagnostics and an optional lock against changes to settings.</p>
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Purpose and retention</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Settings, custom rules, exceptions, filter lists and their sources</td>
+      <td>Used to provide the filtering you select. They are kept until changed or deleted. Downloaded lists are replaced when updated and deleted when you remove the list.</td>
+    </tr>
+    <tr>
+      <td>Daily counts of allowed and blocked queries</td>
+      <td>Local statistics for the last 30 days. Older daily counts are discarded. The counts contain no domain names.</td>
+    </tr>
+    <tr>
+      <td>Short-term statistics</td>
+      <td>Counters for a rolling 15-minute window, held only in memory.</td>
+    </tr>
+    <tr>
+      <td>Recently blocked domains and timestamps</td>
+      <td>Up to 200 entries in memory. Older entries are replaced. Restarting the filter clears the list.</td>
+    </tr>
+    <tr>
+      <td>Indications of attempts by browsers to bypass filtering</td>
+      <td>Up to 100 events in memory with a browser identifier and timestamp. Restarting the filter clears these events. Connection contents are not stored.</td>
+    </tr>
+    <tr>
+      <td>PIN protection, if configured</td>
+      <td>A cryptographic value used to verify the PIN, along with information about failed attempts and lockout periods. The PIN itself is not stored. The verification value is deleted when you remove the PIN or use the app’s uninstall function.</td>
+    </tr>
+    <tr>
+      <td>Trial period and entitlement</td>
+      <td>The trial start date and the date until which access is valid. The trial start date remains in the macOS Keychain after uninstallation so that reinstalling the app does not start a new trial.</td>
+    </tr>
+  </tbody>
+</table>
 
-<p>When you send a support email, you provide contact details and message contents for handling that request. <strong>Open:</strong> the complete purpose mapping, support service providers, access permissions and any additional processing in the shipped version.</p>
+<p>You can view the statistics in the app on the device concerned. They are neither monitored remotely nor sent to us.</p>
 
-<h2 id="3-what-legal-grounds-apply">3. What legal grounds apply?</h2>
+<p>Bubble also writes technical status and error messages to the local macOS system log. macOS manages their retention and deletion. Domain names are logged only when debug logging is enabled. They are marked as private and are normally redacted by macOS, although specific developer configurations can change this protection. Logs are not sent to us automatically.</p>
 
-<p><strong>To establish before approval:</strong> legal grounds and responsibilities for app operation, DNS forwarding, list downloads, diagnostics, possible purchase/subscription processing and support. Contractual purposes, any legitimate interests and balancing assessments, and any required consent must be considered separately. This draft does not claim blanket consent through installation or use.</p>
+<p><strong>Deletion:</strong> You can change or remove individual settings and rules in the app. To uninstall Bubble, first use its uninstall function, then remove the app. macOS does not automatically delete all data containers during this process. Settings, filter lists, daily statistics and the entitlement expiry date may remain and may need to be removed manually. Removing the app does not automatically delete the trial start date in the Keychain or the system logs managed by macOS. For questions about complete removal, contact us at the email address above.</p>
 
-<h2 id="4-when-and-with-whom-is-information-shared">4. When and with whom is information shared?</h2>
+<h2 id="4-dns-services">4. DNS services</h2>
 
-<h3 id="dns-services">DNS services</h3>
+<p>Domain queries that are not blocked locally are sent to the selected DNS service for name resolution. The default is <strong>Quad9</strong>. The connection is encrypted using DNS over HTTPS or DNS over TLS. The DNS provider receives, in particular, the requested domain name and the public IP address required for the connection. Encryption protects the query in transit. The DNS provider can still see it.</p>
 
-<p>The inspected code forwards unblocked or exempt DNS requests to a resolver. It supports DNS-over-HTTPS, DNS-over-TLS and system resolvers. The provider catalogue includes Quad9, Cloudflare and Mullvad, plus custom endpoints; the initial configuration uses DNS-over-HTTPS with Quad9.</p>
+<p>The app also includes a Cloudflare preset. You can use a custom DNS-over-HTTPS service or the system default. The privacy information that applies depends on the service actually used:</p>
 
-<p>The code includes fallback between encrypted DNS and the system resolver. System resolver requests use DNS on port 53 and are not protected by DNS-over-HTTPS or DNS-over-TLS. Settings and failure conditions therefore affect recipients and transmission routes. Resolvers can process received DNS requests and connection data. Encrypted transmission does not provide anonymity from the receiving service.</p>
+<ul>
+  <li><a href="https://quad9.net/privacy/policy/">Quad9 privacy policy</a></li>
+  <li><a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare privacy information for its public DNS resolver</a></li>
+</ul>
 
-<h3 id="filter-lists">Filter lists</h3>
+<p>For local and VPN-related names, certain network exceptions and detection of Wi-Fi sign-in pages, Bubble uses the DNS server provided by the network. These queries are unencrypted. In system-default mode, this applies to all forwarded DNS queries. The recipient is then the DNS service provided by the operating system or network.</p>
 
-<p>Enabled lists are downloaded over HTTPS. Inspected sources include pgl.yoyo.org, raw.githubusercontent.com and, for some lists, a mirror on gitlab.com. Custom list URLs determine additional recipients. List providers and hosting services receive connection data required for downloads; their specific logging and retention practices have not been verified.</p>
+<p>We do not receive these queries. Each DNS provider’s privacy policy explains its further processing and retention.</p>
 
-<h3 id="other-services">Other services</h3>
+<h2 id="5-filter-list-downloads-and-updates">5. Filter list downloads and updates</h2>
 
-<p>The source includes StoreKit components for checking purchase/subscription entitlements. Their use in the final distribution model is not confirmed. Email providers and possible diagnostic transfers must also be assessed.</p>
+<p>Bubble downloads only enabled filter lists. The default lists come from Peter Lowe and HaGeZi. Other available lists include those from Sinfonietta. Lists are downloaded from <code class="language-plaintext highlighter-rouge">pgl.yoyo.org</code> and GitHub (<code class="language-plaintext highlighter-rouge">raw.githubusercontent.com</code>). If the GitHub source is unavailable, GitLab (<code class="language-plaintext highlighter-rouge">gitlab.com</code>) may serve as a fallback for HaGeZi lists. For custom lists, Bubble contacts the addresses you enter.</p>
 
-<p><strong>To complete before approval:</strong> the legal identity and role of actual recipients, privacy information, recipient countries, processing agreements and any international transfers and safeguards. Source code does not establish how third parties handle data.</p>
+<p>To deliver a list, the provider receives your public IP address and connection data, in particular the time of the request and the requested list address. The address can reveal the filter category you selected. Your local statistics, custom blocking rules and visited domains are not sent with the request.</p>
 
-<h2 id="5-how-long-is-information-stored-or-logged">5. How long is information stored or logged?</h2>
+<p>Each provider is responsible for processing and retaining its server access logs. For more information, see <a href="https://pgl.yoyo.org/">Peter Lowe’s site</a>, <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a> and <a href="https://about.gitlab.com/privacy/">GitLab’s privacy statement</a>. If you add a custom source, the information provided by its operator applies.</p>
 
-<p>The inspected code stores configuration and compiled filter lists in a shared container on the Mac. The blocked-domain display uses an in-memory buffer of up to 200 events, including timestamp, domain and blocking source. Statistical counters cover a rolling 15-minute window. These particular buffers are volatile in the inspected code; not all application data is.</p>
+<h2 id="6-app-store-purchases-and-subscriptions">6. App Store, purchases and subscriptions</h2>
 
-<p>Operating system logs also exist. When debug logging is enabled, decisions involving domains can be logged; domain values are marked private in the code. That designation does not guarantee anonymous diagnostics or recordings under every system configuration. Exact retention, access and possible sharing of system logs remain to be verified.</p>
+<p>Apple handles downloads, purchases and subscriptions through the Mac App Store. Apple acts as a separate controller when processing, in particular, the data required for your Apple Account, payment and purchase.</p>
 
-<p><strong>Open:</strong> deletion of configuration, lists, purchase status, optional settings-lock state, exports or support data; behaviour on uninstall; and device-backup effects. Buffer limits do not replace a complete retention and deletion policy.</p>
+<p>Bubble checks your entitlement directly in the app using Apple’s StoreKit and stores the required expiry date locally. Personal subscription data is not sent to mehr.wert in this process. In particular, we do not receive payment details or Apple Account credentials through it.</p>
 
-<h2 id="6-how-is-information-protected">6. How is information protected?</h2>
+<p>For more information, see <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
 
-<p>The code provides for HTTPS list downloads, encrypted DNS options, app sandbox entitlements and local access restrictions. These do not amount to a complete security guarantee. In particular, system-resolver fallback, diagnostic records, actual signed entitlements and access controls must be checked in the shipped app.</p>
+<h2 id="7-email-support">7. Email support</h2>
 
-<p>No promise is made of exclusively local processing, complete anonymity, encryption of every operation or protection against every threat.</p>
+<p>If you contact us, we process your email address, the content of your message and any attachments you choose to send so that we can handle your enquiry. Bubble does not automatically attach diagnostic logs.</p>
 
-<h2 id="7-what-privacy-rights-apply">7. What privacy rights apply?</h2>
+<p>Our email service is provided by STRATO GmbH, Germany. STRATO processes emails on our behalf as our hosting provider. For details, see <a href="https://www.strato.de/datenschutz/">STRATO’s privacy notice</a>.</p>
 
-<p>Where the GDPR applies, rights may include access, rectification, erasure, restriction, portability and objection, subject to the relevant legal conditions. Consent may be withdrawn for the future without affecting earlier lawful processing. You also have a right to complain to a supervisory authority.</p>
+<p>We delete support enquiries once the case is closed. If specific content is subject to statutory retention requirements, we keep it for the legally required period and then delete it.</p>
 
-<p>Send requests to <strong>kontakt@mehrwert.tech</strong>. <strong>Open:</strong> the competent authority and procedures for data held solely on the device or by DNS/list providers acting as independent controllers.</p>
+<h2 id="8-purposes-and-legal-bases">8. Purposes and legal bases</h2>
 
-<h2 id="8-tracking-and-do-not-track">8. Tracking and Do Not Track</h2>
+<p>Where personal data is processed to provide filtering, resolve queries using the selected DNS service, retrieve enabled filter lists or verify trial periods and subscriptions, the purpose is to perform the user agreement under Article 6(1)(b) GDPR. Without the data required for these functions, we cannot provide them.</p>
 
-<p>Filtering known tracking domains is distinct from any collection by the application itself. Inspection of selected source areas does not establish the absence of telemetry, analytics SDKs, crash reports or other transfers. The full release, dependencies and diagnostic options require review. No general support for DNT signals is asserted.</p>
+<p>Technical troubleshooting and protection against repeated misuse of the trial period serve our legitimate interests in operating a secure, functional and economically viable app under Article 6(1)(f) GDPR.</p>
 
-<h2 id="9-other-regional-privacy-rights">9. Other regional privacy rights</h2>
+<p>We handle contract-related support enquiries under Article 6(1)(b) GDPR. For other enquiries, we rely on our legitimate interest in responding under Article 6(1)(f) GDPR. Where retention is legally required, the basis is Article 6(1)(c) GDPR.</p>
 
-<p>Before publication, determine the territorial scope and additional duties outside the EU based on actual distribution regions. International boilerplate from the myWork source is not automatically adopted.</p>
+<p>Where storing or accessing information on your device is strictly necessary to provide app functions you expressly request, the legal basis is section 25(2), no. 2 of the German Telecommunications Digital Services Data Protection Act (TDDDG).</p>
 
-<h2 id="10-updates-to-this-notice">10. Updates to this notice</h2>
+<h2 id="9-processing-outside-the-eu-and-eea">9. Processing outside the EU and EEA</h2>
 
-<p>This is an unapproved draft dated 8 December 2026. Before publication, reconcile the app version, data flows and legal review. Only a separately approved version may be used as the final notice.</p>
+<p>Direct connections to DNS, filter list and App Store providers may involve processing outside the European Union or the European Economic Area, particularly in Switzerland and the United States. Quad9 is based in Switzerland, for which the European Commission has adopted an adequacy decision.</p>
 
-<h2 id="11-contact">11. Contact</h2>
+<p>In their privacy statements linked above, GitHub and GitLab explain their use of the EU-US Data Privacy Framework and EU Standard Contractual Clauses for international transfers. The providers’ privacy information explains where processing takes place, which safeguards apply and how you can inspect or request them. For custom DNS services or filter list sources, the recipients and processing locations depend on your selection.</p>
 
-<p><strong>mehr.wert Software und IT Beratung GmbH</strong><br />
-Email: <strong>kontakt@mehrwert.tech</strong><br />
-The full current postal address must be added before approval.</p>
+<h2 id="10-your-rights">10. Your rights</h2>
 
-<h2 id="12-reviewing-changing-or-deleting-data">12. Reviewing, changing or deleting data</h2>
+<p>Subject to the applicable legal requirements, you have the right to access your personal data and to request rectification, erasure, restriction of processing and data portability. Where processing is based on consent, you can withdraw that consent at any time with effect for the future.</p>
 
-<p>Personal blocklists, allowed domains and list selection form part of the app configuration. Exact steps to change, reset and delete stored data must be documented against the release version. Use the contact address above for other requests. Uninstalling the app is not claimed to delete data held by DNS, list or email providers.</p>
-</div>
+<p><strong>Where processing is based on legitimate interests, you may object on grounds relating to your particular situation.</strong></p>
+
+<p>To exercise your rights, email us at <a href="mailto:kontakt@mehrwert.tech">kontakt@mehrwert.tech</a>. We cannot access app data stored exclusively on your device. You can manage and delete it on that device. For processing carried out by external providers acting as separate controllers, you may also contact them directly.</p>
+
+<p>You may lodge a complaint with a data protection supervisory authority, in particular where you live or work or where the suspected infringement took place. Our competent supervisory authority is the <a href="https://www.baden-wuerttemberg.datenschutz.de/beschwerde/">State Commissioner for Data Protection and Freedom of Information of Baden-Württemberg</a>.</p>
+
+<p>We do not carry out automated decision-making, including profiling, within the meaning of Article 22 GDPR.</p>
+
 
 
   
