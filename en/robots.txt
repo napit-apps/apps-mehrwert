@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://apps.mehrwert.tech/sitemap.xml
+Sitemap: https://apps.mehrwert.tech/en/sitemap.xml
