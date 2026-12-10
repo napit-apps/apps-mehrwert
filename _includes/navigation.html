@@ -7,14 +7,14 @@
 <summary aria-label="{{ copy.common.app_menu | escape }}: {{ copy.apps[item.app_id].name | escape }}"><span class="menu-chevron" aria-hidden="true"></span></summary>
 <ul>
 <li><a href="{{ item.url | localized_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ copy.common.product_overview }}</a></li>
+{% assign support_url = item.url | append: 'support/' %}
+<li><a href="{{ support_url | localized_url }}"{% if page.url == support_url %} aria-current="page"{% endif %}>{{ copy.common.support }}</a></li>
 {% assign privacy_url = item.url | append: 'privacy/' %}
 <li><a href="{{ privacy_url | localized_url }}"{% if page.url == privacy_url %} aria-current="page"{% endif %}>{{ copy.common.privacy_policy }}</a></li>
 {% if item.terms_available %}
 {% assign terms_url = item.url | append: 'terms/' %}
 <li><a href="{{ terms_url | localized_url }}"{% if page.url == terms_url %} aria-current="page"{% endif %}>{{ copy.common.terms }}</a></li>
 {% endif %}
-{% assign support_url = item.url | append: 'support/' %}
-<li><a href="{{ support_url | localized_url }}"{% if page.url == support_url %} aria-current="page"{% endif %}>{{ copy.common.support }}</a></li>
 <li>{% include provider-link.html app_id=item.app_id %}</li>
 </ul>
 </details>
