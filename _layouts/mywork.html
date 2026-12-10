@@ -72,7 +72,7 @@ layout: default
 <section id="faq" class="section shell faq">
   <h2>{{ detail.faq_title }}</h2>
   {% for item in detail.faq %}
-  <details open>
+  <details>
     <summary>{{ item.question }}</summary>
     <p>{{ item.answer | replace: 'sag.hallo@marcelruss.de', '<a href="mailto:sag.hallo@marcelruss.de">sag.hallo@marcelruss.de</a>' }}</p>
   </details>
