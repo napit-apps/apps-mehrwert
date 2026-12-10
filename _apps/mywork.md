@@ -1,6 +1,7 @@
 ---
 {
   "app_id": "mywork",
+  "terms_available": true,
   "layout": "mywork",
   "original_store_url": "https://apps.apple.com/de/app/mywork/id487617582?l=de#?platform=iphone",
   "order": 2,

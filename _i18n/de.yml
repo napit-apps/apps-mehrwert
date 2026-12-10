@@ -3,8 +3,8 @@ common:
   nav: Navigation
   apps: Apps
   app_menu: App-Untermenü
-  product_overview: Produktübersicht
-  privacy_policy: Datenschutzerklärung
+  product_overview: Übersicht
+  privacy_policy: Datenschutz
   all: Alle Apps
   legal: Rechtliches
   company: Zur mehr.wert-Website
