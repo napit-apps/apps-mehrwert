@@ -54,7 +54,7 @@ Weitere Informationen zur Verarbeitung personenbezogener Daten findest du in der
 
 ## 5. Verantwortung für Einträge und Auswertungen
 
-myWork unterstützt dich bei der Erfassung und Auswertung deiner Arbeitszeit. Prüfe insbesondere Einträge, Berechnungen und exportierte Berichte auf ihre Richtigkeit, bevor du sie etwa für Abrechnungen, arbeitsrechtliche Nachweise oder gegenüber Dritten verwendest.
+myWork unterstützt dich bei der Erfassung und Auswertung deiner Arbeitszeit. Prüfe insbesondere Einträge, Berechnungen und exportierte Berichte auf ihre Richtigkeit, bevor du sie etwa für Abrechnungen, arbeitsrechtliche Nachweise oder gegenüber Dritten verwendest. Berechnungsfehler können trotz sorgsamer Prüfung der Funktionen nicht gänzlich ausgeschlossen werden.
 
 myWork ersetzt keine rechtliche, steuerliche oder arbeitsrechtliche Beratung. Gesetzliche Rechte bei Mängeln der App bleiben unberührt.
 
