@@ -113,18 +113,18 @@ apps:
   bubble:
     name: Bubble
     category: Bubble für macOS
-    tagline: Dein Internet. Deine Regeln.
-    description: Mit Bubble filterst du unerwünschte Domains auf deinem Mac. Nutze
-      Filterlisten, eigene Sperren und Ausnahmen sowie optionale Kategorien.
-    seo_title: Bubble für macOS – Websites und unerwünschte Domains filtern
-    intro: 'Werbung, unerwünschte Inhalte oder Seiten, die du lieber meiden möchtest:
-      Bubble hilft dir, sie bereits beim Verbindungsaufbau zu filtern. Auf deinem
-      Mac, nicht nur in einem einzelnen Browser.'
-    image_alt: ''
+    tagline: Schützt, was dir wichtig ist.
+    description: Bubble für den Mac blockiert schädliche Seiten, Betrug und ungeeignete
+      Inhalte, bevor sie laden – für deine Familie, deine Fotos, dein Geld und deine
+      Identität.
+    seo_title: Bubble für macOS – Schützt, was dir wichtig ist
+    intro: Bubble hält schädliche Seiten, Betrug und ungeeignete Inhalte fern – bevor
+      sie überhaupt laden.
+    image_alt: Ein Laptop, geschützt in einer leuchtenden Blase
     card:
       category: Für macOS
-      text: Blende unerwünschte Websites und bekannte Störquellen aus – mit persönlichen
-        Filterregeln, die dich auf deinem Mac begleiten.
+      text: Bubble blockiert schädliche Seiten, Betrug und ungeeignete Inhalte, bevor
+        sie laden – zu Hause, im Büro und unterwegs.
       cta: Bubble entdecken
     assets:
       label: Bild-Platzhalter
@@ -358,3 +358,112 @@ mywork_detail:
     "download_text": "Die Basisversion von myWork ist ein Leben lang kostenlos nutzbar. Probiere außerdem die Vollversion unverbindlich in der kostenlosen Testphase aus und entdecke, wie einfach Zeiterfassung sein kann.",
     "download_cta": "Jetzt herunterladen"
   }
+
+bubble_detail:
+  hero:
+    eyebrow: Bubble · DNS-Schutz für den Mac
+    title: Schützt, was dir wichtig ist.
+    lead: Bubble hält schädliche Seiten, Betrug und ungeeignete Inhalte fern – bevor sie überhaupt laden.
+    cta_pending: Zum Download-Status
+    secondary_cta: Was Bubble schützt
+    note: Für den Mac. Bald auch für iPhone und iPad.
+  principle:
+    eyebrow: Das Prinzip
+    title: Dein Mac ist die Tür zur Welt. Bubble passt auf, wohin sie führt.
+    text: Jede Adresse, die aufgerufen wird, prüft Bubble zuerst. Steht sie auf einer Blockliste, blockiert Bubble sie – sie lädt gar nicht erst. In jeder App, in jedem Browser. Still im Hintergrund.
+  protect:
+    eyebrow: Was Bubble schützt
+    title: Was in die Blase gehört.
+    intro: Es geht nicht um Technik. Es geht um das, was du nicht verlieren willst.
+    family:
+      title: Deine Familie.
+      text: Damit die Kinder die Welt entdecken können – ohne über Dinge zu stolpern, die nicht für sie gedacht sind. Jugendschutz mit einem Schalter, für alle Geräte im Haushalt.
+    tiles:
+    - icon: identity
+      title: Deine Identität.
+      text: Phishing-Seiten, die Passwörter abgreifen wollen, und Tracker, die Profile über dich sammeln, bleiben draußen.
+    - icon: photos
+      title: Deine Erinnerungen.
+      text: 'Familienfotos, Videos, Dokumente: Bekannte Adressen, über die Schadsoftware nachgeladen wird, werden blockiert.'
+    - icon: money
+      title: Dein Geld.
+      text: Gefälschte Bank- und Shopseiten werden gesperrt, bevor jemand seine Daten eintippt.
+    - icon: projects
+      title: Deine Projekte.
+      text: Arbeit, Kundendaten, Ideen – geschützt vor schädlichen Seiten. Und weniger Ablenkung durch Werbung.
+  features:
+    eyebrow: Die App
+    title: Schutz, den man nicht bemerkt.
+    text: Eine native Mac-App, die sich anfühlt wie ein Teil von macOS. Status, Geräte und Aktivität – alles auf einen Blick.
+    screenshot_alt: 'Bubble Hauptfenster: Übersicht mit Status „Schutz aktiv“, blockierten Anfragen und letzter Aktivität'
+    items:
+    - title: Blocklisten
+      text: Werbung & Tracking, Jugendschutz und schädliche Seiten – per Schalter.
+    - title: Eigene Regeln
+      text: Einzelne Adressen erlauben oder sperren.
+    - title: Aktivität
+      text: Nachvollziehen, was blockiert wurde.
+    - title: An oder aus
+      text: Schutz mit einem Klick ein- oder ausschalten.
+  menubar:
+    eyebrow: In der Menüleiste
+    title: Ein Blick genügt.
+    circle_label: 'Kreis:'
+    circle_text: Bubble passt auf.
+    triangle_label: 'Warndreieck:'
+    triangle_text: Etwas braucht deine Aufmerksamkeit – und Bubble sagt dir genau, was zu tun ist.
+    popover_alt: 'Menüleisten-Popover: „Schutz aktiv“ im hellen Modus und „Konfiguration unvollständig“ im dunklen Modus'
+  steps:
+    eyebrow: So geht's
+    title: Drei Schritte. Durchatmen.
+    items:
+    - number: '01'
+      title: Laden.
+      text: Bubble aus dem Mac App Store laden und öffnen.
+    - number: '02'
+      title: Schutz wählen.
+      text: Listen aktivieren, bei Bedarf eigene Regeln ergänzen.
+    - number: '03'
+      title: Durchatmen.
+      text: 'Der Kreis in der Menüleiste zeigt: Bubble passt auf.'
+  audience:
+    eyebrow: Für wen
+    title: Für alle. Und überall.
+    intro: Zu Hause, im Büro, bei Freunden oder im Urlaub – Bubble ist dabei, wo dein Mac ist.
+    items:
+    - variant: family
+      label: Familien
+      title: Kinder, Erinnerungen, Konten. Alles in einer Blase.
+      text: Für die Macs der Kinder genauso wie für den Familienrechner mit den Urlaubsfotos und dem Online-Banking. Einmal eingerichtet, passt Bubble auf – ohne Kontrollsoftware-Gefühl.
+    - variant: business
+      label: Kleine Büros & Selbstständige
+      title: Was dein Geschäft ausmacht, bleibt drin.
+      text: 'Kundendaten, Projekte, Geschäftskonten: Bubble schützt vor schädlichen Seiten und Betrugsversuchen – ohne eigene IT-Abteilung. Mit eigenen Regeln, wo du sie brauchst.'
+    - variant: travel
+      label: Unterwegs
+      title: Dein Schutz reist mit.
+      text: 'Im Café, im Hotel, bei Freunden oder im Urlaub: Bubble läuft auf deinem Mac und schützt ihn in jedem Netz – im WLAN genauso wie über den Hotspot deines Handys.'
+  download:
+    title: Entdecke Bubble im App Store.
+    product: Bubble für macOS
+    cta: Im Mac App Store laden
+    status: Der Download ist hier noch nicht verfügbar. Der Link zum Mac App Store folgt mit der Veröffentlichung.
+    ios: Versionen für iOS und iPadOS sind in Vorbereitung.
+  faq:
+  - question: Ist Bubble eine Firewall oder ein Virenscanner?
+    answer: 'Nein. Bubble blockiert Adressen: Bekannte schädliche, betrügerische oder ungeeignete Seiten werden gar nicht erst aufgerufen. Ein Virenscanner und regelmäßige Backups bleiben sinnvoll.'
+  - question: Funktioniert Bubble auch im Handynetz – oder nur im WLAN?
+    answer: 'In jedem Netz. Bubble läuft direkt auf deinem Mac und schützt ihn überall: zu Hause, bei Freunden, bei der Arbeit oder im Urlaub – im WLAN genauso wie über den Hotspot deines Handys.'
+  - question: Funktioniert Bubble in jedem Browser?
+    answer: Ja. Bubble prüft Adressen auf Systemebene und wirkt damit für alle Browser und Apps auf deinem Mac – ganz ohne Browser-Erweiterung.
+  - question: Kann ich einzelne Seiten trotzdem erlauben?
+    answer: Ja. Unter „Eigene Regeln“ legst du fest, welche Adressen immer erlaubt oder immer gesperrt sind.
+  - question: Was bedeutet das Warndreieck in der Menüleiste?
+    answer: Bubble ist nicht vollständig eingerichtet, zum Beispiel weil kein Upstream-DNS erreichbar ist. Ein Klick auf das Symbol zeigt, was passiert ist und wie du es behebst.
+  - question: Kann ich den Schutz ausschalten?
+    answer: Ja. Über die Menüleiste schaltest du den Schutz mit einem Klick aus – und genauso wieder an.
+  - question: Gibt es Bubble auch für iPhone und iPad?
+    answer: Noch nicht – Versionen für iOS und iPadOS sind in Arbeit und folgen in Kürze. Bis dahin gibt es Bubble für den Mac.
+  notice:
+    title: Gut zu wissen
+    text: 'Keine Blockliste ist zu 100 % vollständig. Manches rutscht durch, manches wird zu viel blockiert – über „Eigene Regeln“ lässt sich das jederzeit korrigieren. Und auch die beste Blockliste schützt nicht vor allem: Betrugsversuche, Kontakte mit Fremden oder Inhalte auf erlaubten Seiten ersetzen kein Gespräch und keine Aufmerksamkeit. Bubble ist keine Firewall und kein Virenscanner; regelmäßige Backups bleiben wichtig.'
