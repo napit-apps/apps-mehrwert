@@ -48,7 +48,7 @@ myWork unterstützt außerdem die optionale Datensicherung und Wiederherstellung
 
 Für die Nutzung von Dropbox gelten zusätzlich die Bedingungen und Datenschutzinformationen von Dropbox. Verfügbarkeit und Zugriff auf Sicherungen hängen auch von deinem Dropbox-Konto und dem Dienst ab.
 
-Weitere Informationen zur Verarbeitung personenbezogener Daten findest du in der [Datenschutzerklärung](/mywork/privacy/).
+Weitere Informationen zur Verarbeitung personenbezogener Daten findest du in der [Datenschutzerklärung]({{ '/mywork/privacy/' | localized_url }}).
 
 ## 5. Verantwortung für Einträge und Auswertungen
 

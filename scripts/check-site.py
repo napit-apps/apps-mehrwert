@@ -60,7 +60,7 @@ for path, page in pages.items():
     for url in alternates.values(): target(urlsplit(url).path, path)
     description = [a.get('content') for t,a in page.tags if a.get('name') == 'description']
     assert len(description) == 1 and description[0], (relative, 'description')
-    legal_draft = relative.removeprefix('en/') in ['bubble/privacy/index.html', 'mywork/privacy/index.html', 'mymoney/privacy/index.html', 'bubble/terms/index.html', 'bubble/provider/index.html']
+    legal_draft = relative.removeprefix('en/') in ['bubble/privacy/index.html', 'bubble/terms/index.html', 'bubble/provider/index.html', 'mywork/terms/index.html', 'mymoney/terms/index.html']
     robots = [a.get('content') for t,a in page.tags if a.get('name') == 'robots']
     assert bool(robots) == (args.preview or legal_draft or relative.endswith('404.html')), (relative, robots)
     for tag,attrs in page.tags:
@@ -81,7 +81,7 @@ for lang in ['', 'en']:
     for loc in ET.parse(sitemap).iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc'):
         assert '404.html' not in loc.text
         assert not any('/bubble/' + kind + '/' in loc.text for kind in ['privacy', 'terms', 'provider'])
-        assert not any('/' + app + '/privacy/' in loc.text for app in ['mywork', 'mymoney'])
+        assert not any('/' + app + '/terms/' in loc.text for app in ['mywork', 'mymoney'])
         target(urlsplit(loc.text).path, root/'index.html')
 assert not (root/'docs').exists() and not (root/'scripts').exists()
 assert (root/'CNAME').exists() != args.preview

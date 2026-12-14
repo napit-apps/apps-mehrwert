@@ -7,7 +7,7 @@ app_id: bubble
 title_key: privacy
 permalink: /bubble/privacy/
 ---
-# Datenschutzerklärung für Bubble
+## Datenschutzerklärung für Bubble
 
 Stand: 10. Dezember 2026
 

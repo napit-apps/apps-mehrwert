@@ -7,7 +7,7 @@ app_id: bubble
 title_key: privacy
 permalink: /bubble/privacy/
 ---
-# Privacy Policy for Bubble
+## Privacy Policy for Bubble
 
 Last updated: December 10, 2026
 
