@@ -19,6 +19,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{% if page.apple_eula_redirect %}<meta http-equiv="refresh" content="0; url={{ site.apple_eula_url | escape }}">{% endif %}
 <title>{{ meta_title | strip | escape }}</title>
 <meta name="description" content="{{ meta_description | escape }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url | localized_url }}">

@@ -1,0 +1,7 @@
+---
+layout: null
+languages: [de]
+permalink: /.htaccess
+sitemap: false
+---
+RedirectMatch 301 "^/(?:en/)?bubble/terms(?:/index[.]html|/)?$" {{ site.apple_eula_url }}

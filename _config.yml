@@ -4,6 +4,7 @@ title: "mehr.wert Apps"
 default_lang: de
 languages: [de, en]
 default_locale_in_subfolder: false
+apple_eula_url: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 exclude_from_localizations: [assets, robots.txt, CNAME]
 plugins:
   - jekyll-multiple-languages-plugin
