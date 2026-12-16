@@ -111,19 +111,18 @@ apps:
   bubble:
     name: Bubble
     category: Bubble for macOS
-    tagline: Your internet. Your rules.
-    description: Filter unwanted domains on your Mac with Bubble. Use existing filter
-      lists, personal block and allow rules, and optional content categories.
-    seo_title: Bubble for macOS – Filter unwanted websites and domains
-    intro: 'Unwanted ads, distracting websites, or content you''d rather avoid: Bubble
-      helps filter domains before a connection is made. On your Mac, not just in one
-      browser.'
-    image_alt: ''
+    tagline: Protects what matters to you.
+    description: Bubble for Mac blocks harmful sites, scams and inappropriate content
+      before they load – for your family, your photos, your money and your identity.
+    seo_title: Bubble for macOS – Protects what matters to you
+    intro: Bubble keeps harmful sites, scams and inappropriate content away – before
+      they even load.
+    image_alt: A laptop protected inside a glowing bubble
     card:
       category: For macOS
-      text: Filter unwanted websites and familiar online distractions using personalized
-        rules that stay with you on your Mac.
-      cta: Explore Bubble
+      text: Bubble blocks harmful sites, scams and inappropriate content before they
+        load – at home, at work and on the go.
+      cta: Discover Bubble
     assets:
       label: Image placeholder
       icon: App icon to follow
@@ -345,3 +344,112 @@ mywork_detail:
     "download_text": "The basic version of myWork is free to use for life. You can also try the full version without obligation during the free trial and discover how easy time tracking can be.",
     "download_cta": "Download now"
   }
+
+bubble_detail:
+  hero:
+    eyebrow: Bubble · DNS protection for your Mac
+    title: Protects what matters to you.
+    lead: Bubble keeps harmful sites, scams and inappropriate content away – before they even load.
+    cta_pending: Download status
+    secondary_cta: What Bubble protects
+    note: For Mac. Coming soon to iPhone and iPad.
+  principle:
+    eyebrow: The idea
+    title: Your Mac is your door to the world. Bubble watches where it leads.
+    text: Bubble checks every address before it is opened. If it is on a blocklist, Bubble blocks it – it never even loads. In every app, in every browser. Quietly in the background.
+  protect:
+    eyebrow: What Bubble protects
+    title: What belongs inside the bubble.
+    intro: It's not about technology. It's about what you don't want to lose.
+    family:
+      title: Your family.
+      text: So your kids can explore the world without stumbling across things that aren't meant for them. Parental protection with a single switch, for every device in your household.
+    tiles:
+    - icon: identity
+      title: Your identity.
+      text: Phishing sites trying to steal passwords and trackers building profiles about you stay outside.
+    - icon: photos
+      title: Your memories.
+      text: 'Family photos, videos, documents: known addresses used to download malware are blocked.'
+    - icon: money
+      title: Your money.
+      text: Fake banking and shopping sites are blocked before anyone types in their details.
+    - icon: projects
+      title: Your projects.
+      text: Work, customer data, ideas – protected from harmful sites. And fewer distracting ads.
+  features:
+    eyebrow: The app
+    title: Protection you don't notice.
+    text: A native Mac app that feels like part of macOS. Status, devices and activity – all at a glance.
+    screenshot_alt: 'Bubble main window: overview with “Protection active” status, blocked requests and recent activity'
+    items:
+    - title: Blocklists
+      text: Ads & tracking, parental protection and harmful sites – at the flick of a switch.
+    - title: Your own rules
+      text: Allow or block individual addresses.
+    - title: Activity
+      text: See what was blocked.
+    - title: On or off
+      text: Turn protection on or off with one click.
+  menubar:
+    eyebrow: In the menu bar
+    title: One glance is enough.
+    circle_label: 'Circle:'
+    circle_text: Bubble is watching out.
+    triangle_label: 'Warning triangle:'
+    triangle_text: Something needs your attention – and Bubble tells you exactly what to do.
+    popover_alt: 'Menu bar popover: “Protection active” in light mode and “Configuration incomplete” in dark mode'
+  steps:
+    eyebrow: How it works
+    title: Three steps. Breathe out.
+    items:
+    - number: '01'
+      title: Download.
+      text: Get Bubble from the Mac App Store and open it.
+    - number: '02'
+      title: Choose your protection.
+      text: Turn on lists and add your own rules if you like.
+    - number: '03'
+      title: Breathe out.
+      text: 'The circle in the menu bar shows it: Bubble is watching out.'
+  audience:
+    eyebrow: Who it's for
+    title: For everyone. Everywhere.
+    intro: At home, at work, at a friend's place or on holiday – Bubble goes wherever your Mac goes.
+    items:
+    - variant: family
+      label: Families
+      title: Kids, memories, accounts. All in one bubble.
+      text: For the kids' Macs just as much as for the family computer with the holiday photos and online banking. Set it up once and Bubble watches out – without feeling like surveillance software.
+    - variant: business
+      label: Small offices & freelancers
+      title: What makes your business stays inside.
+      text: 'Customer data, projects, business accounts: Bubble protects against harmful sites and scams – no IT department required. With your own rules wherever you need them.'
+    - variant: travel
+      label: On the go
+      title: Your protection travels with you.
+      text: 'At a café, in a hotel, at a friend''s place or on holiday: Bubble runs on your Mac and protects it on any network – on Wi-Fi just as much as via your phone''s hotspot.'
+  download:
+    title: Discover Bubble on the App Store.
+    product: Bubble for macOS
+    cta: Download on the Mac App Store
+    status: A download is not available here yet. The Mac App Store link will follow at launch.
+    ios: Versions for iOS and iPadOS are in preparation.
+  faq:
+  - question: Is Bubble a firewall or a virus scanner?
+    answer: 'No. Bubble blocks addresses: known harmful, fraudulent or inappropriate sites are never opened in the first place. A virus scanner and regular backups still make sense.'
+  - question: Does Bubble also work on mobile data – or only on Wi-Fi?
+    answer: 'On any network. Bubble runs directly on your Mac and protects it everywhere: at home, at a friend''s place, at work or on holiday – on Wi-Fi just as much as via your phone''s hotspot.'
+  - question: Does Bubble work in every browser?
+    answer: Yes. Bubble checks addresses at system level, so it works for every browser and app on your Mac – no browser extension needed.
+  - question: Can I still allow individual sites?
+    answer: Yes. Under “Your own rules” you decide which addresses are always allowed or always blocked.
+  - question: What does the warning triangle in the menu bar mean?
+    answer: Bubble isn't fully set up, for example because no upstream DNS server can be reached. Click the icon to see what happened and how to fix it.
+  - question: Can I turn protection off?
+    answer: Yes. Turn protection off from the menu bar with one click – and back on just as easily.
+  - question: Is Bubble available for iPhone and iPad?
+    answer: Not yet – versions for iOS and iPadOS are in the works and coming soon. Until then, Bubble is available for Mac.
+  notice:
+    title: Good to know
+    text: 'No blocklist is 100% complete. Some things slip through, some get blocked unnecessarily – you can correct that at any time under “Your own rules”. And even the best blocklist can''t protect against everything: scams, contact with strangers or content on allowed sites are no substitute for conversation and attention. Bubble is not a firewall or a virus scanner; regular backups remain important.'

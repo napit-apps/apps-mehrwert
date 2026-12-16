@@ -19,7 +19,7 @@ class Document(HTMLParser):
         if self.in_title:self.titles.append(data)
 
 root=Path(sys.argv[1] if len(sys.argv)>1 else '_site')
-for prefix, title, status in [('', 'Bubble für macOS – Websites und unerwünschte Domains filtern', 'Der Download ist hier noch nicht verfügbar.'),('en/', 'Bubble for macOS – Filter unwanted websites and domains', 'A download is not available here yet.')]:
+for prefix, title, status in [('', 'Bubble für macOS – Schützt, was dir wichtig ist', 'Der Download ist hier noch nicht verfügbar.'),('en/', 'Bubble for macOS – Protects what matters to you', 'A download is not available here yet.')]:
     home=Document(root/prefix/'index.html')
     # Each navigation has a direct product link and an overview link per app.
     links=[url.rstrip('/').split('/')[-1] for url in home.links if url.rstrip('/').split('/')[-1] in ['bubble','mywork','mymoney']]
@@ -28,10 +28,13 @@ for prefix, title, status in [('', 'Bubble für macOS – Websites und unerwüns
     text=' '.join(product.text)
     assert product.titles==[title]
     assert status in text
-    assert '#download' in product.links and '#how-it-works' in product.links
+    assert '#download' in product.links and '#schutz' in product.links
+    assert 'filter' not in text.lower(), 'Bubble copy says blocking, not filtering'
     assert not any('apps.apple.com' in url for url in product.links), 'Unconfirmed store CTA'
     assert not (root/prefix/'new-app').exists(), 'Old announcement still built'
     assert 'iOS' in text and 'iPadOS' in text
-    for kind in ['privacy','terms','support','provider']:
-        assert any(url.endswith('/bubble/'+kind+'/') for url in product.links)
+    for kind in ['privacy','terms','support']:
+        assert any(url.endswith('/bubble/'+kind+'/') for url in product.links), kind
+    # Bubble's provider information is the mehr.wert imprint on the corporate site.
+    assert any(url.startswith('https://mehrwert.tech/') and 'imprint' in url for url in product.links), 'provider'
 print('OK: Bubble first in desktop/mobile navigation and portfolio; DE/EN SEO, download state and legal links.')

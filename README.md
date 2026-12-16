@@ -109,6 +109,17 @@ ist deshalb noch offen; der erfolgreiche Build ist kein Nachweis dafür.
 
 ## Bubble pflegen
 
+Die Produktseite nutzt das eigene Layout `_layouts/bubble.html` (Landingpage im
+mehr.wert-Design, Styles in `assets/scss/_bubble.scss`, Icons in `_includes/bubble-icon.html`).
+Texte stehen je Sprache unter `bubble_detail`; `apps.bubble` liefert weiterhin Name,
+SEO-Titel, Beschreibung und Portfolio-Kachel. Bilder liegen unter `assets/images/apps/bubble/`.
+Wording: Bubble *blockiert* Adressen – nicht „filtern“ (wird von `check-bubble.py` geprüft).
+Alle Download-CTAs führen auf `#download`, bis `store_url` in `_apps/bubble.md` gesetzt ist;
+danach verlinken sie auf den Mac App Store (Statusprüfung in `check-bubble.py` dann anpassen).
+
+Ältere Bubble-Bausteine (`benefits`, `about`, `gallery`, `explanation` …) in `apps.bubble`
+werden vom neuen Layout nicht mehr gerendert.
+
 Quelle: `docs/Bubble_Website-Texte_Entwurf.md` (unverändert).
 Zusätzliche optionale Textblöcke in `apps.bubble`: `card`, `assets`, `about`,
 `gallery`, `audience`, `explanation`, `download` und `seo_title`.

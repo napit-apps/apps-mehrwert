@@ -42,7 +42,7 @@ myMoney ersetzt keine individuelle Finanz-, Steuer- oder Rechtsberatung. Deine g
 
 ## 5. Datenschutz
 
-Du kannst deine Finanzdaten direkt auf deinem Gerät erfassen und verwalten. Wenn du die optionale iCloud-Datensicherung verwendest, werden die dafür vorgesehenen Daten über Apples Dienste gespeichert. Einzelheiten zur Verarbeitung personenbezogener Daten findest du in der [Datenschutzerklärung für myMoney](/mymoney/privacy/).
+Du kannst deine Finanzdaten direkt auf deinem Gerät erfassen und verwalten. Wenn du die optionale iCloud-Datensicherung verwendest, werden die dafür vorgesehenen Daten über Apples Dienste gespeichert. Einzelheiten zur Verarbeitung personenbezogener Daten findest du in der [Datenschutzerklärung für myMoney]({{ '/mymoney/privacy/' | localized_url }}).
 
 ## 6. Updates und Änderungen
 

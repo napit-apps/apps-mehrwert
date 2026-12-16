@@ -1,0 +1,89 @@
+// Scoped to the Bubble product page (landing page design, mehr.wert tokens).
+.bubble-page {
+  .bubble-hero {
+    background:
+      radial-gradient(circle at 10% -20%, $extra-color 0%, rgba($primary-color, 0) 33%),
+      radial-gradient(circle at 90% -20%, $primary-color 0%, rgba($white, 0) 66%),
+      linear-gradient($secondary-color-dark 0%, $secondary-color 100%);
+    padding-block: clamp(56px, 8vw, 98px) clamp(72px, 10vw, 144px);
+  }
+  .bubble-hero h1 { max-width: 14ch; }
+  .bubble-hero-image { justify-self: center; width: min(100%, 480px); }
+  .bubble-actions { display: flex; flex-wrap: wrap; gap: 16px; }
+  .button-ghost { background: transparent; color: $white; border: 1px solid rgba($white, .6); }
+  .button-ghost:hover { background: rgba($white, .08); color: $white; }
+  .bubble-note { font-size: .85rem; color: #b9b2c3; }
+  .bubble-eyebrow { color: #4b6d5b; margin-bottom: 12px; }
+  .bubble-lead { color: var(--muted); font-size: 1.12rem; max-width: 64ch; }
+  .bubble-heading { max-width: 760px; }
+  .bubble-heading h2 + .bubble-lead { margin-top: 12px; }
+  .bubble-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 64px; align-items: start; }
+  .bubble-split .bubble-lead { margin-top: 32px; }
+  .bubble-sand { background: #eeede8; }
+  .bubble-grid { margin-top: 40px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .bubble-grid-audience { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
+  .bubble-card { background: var(--paper); border-top: 3px solid #b9b2c3; padding: 30px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; min-height: 280px; }
+  .bubble-grid-audience .bubble-card { min-height: 0; justify-content: flex-start; }
+  .bubble-card h3 { font-size: 1.45rem; }
+  .bubble-card p { margin-top: 8px; color: var(--muted); font-size: 1rem; line-height: 1.7; }
+  .bubble-card .eyebrow { margin: 0 0 12px; color: #54416b; font-size: .75rem; }
+  .bubble-card-primary, .bubble-card-family { background: #e4eee7; border-top-color: #386c55; }
+  .bubble-card-primary p, .bubble-card-family p:not(.eyebrow) { color: var(--ink); }
+  .bubble-card-family .eyebrow, .bubble-card-travel .eyebrow { color: #355944; }
+  .bubble-card-travel { border-top-color: $primary-color; }
+  .bubble-card-wide { grid-column: span 2; }
+  .bubble-card-wide h3 { font-size: clamp(1.6rem, 2.4vw, 2.2rem); }
+  .bubble-card-icon { color: #386c55; }
+  .bubble-screenshot { margin-top: 40px; }
+  .bubble-features { margin-top: 40px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
+  .bubble-features article { border-top: 2px solid $primary-color; padding-top: 16px; }
+  .bubble-features h3 { font-size: 1.15rem; letter-spacing: -.02em; }
+  .bubble-features p { margin-top: 6px; color: var(--muted); font-size: .9rem; line-height: 1.6; }
+  .bubble-menubar { align-items: center; }
+  .bubble-states { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 16px; }
+  .bubble-states li { display: flex; gap: 16px; align-items: flex-start; }
+  .bubble-states svg { flex: 0 0 40px; }
+  .bubble-states p { margin: 0; }
+  .bubble-steps { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .bubble-steps li { border-top: 3px solid var(--ink); padding-top: 20px; }
+  .bubble-step-number { display: block; font-family: $heading-font; font-size: 3rem; line-height: 1; letter-spacing: -.035em; color: #386c55; }
+  .bubble-steps h3 { margin-top: 16px; }
+  .bubble-steps p { margin-top: 8px; color: var(--muted); }
+  .bubble-dark { background: $secondary-color; color: $white; border-bottom: 0; }
+  .bubble-dark h2 { max-width: 18ch; }
+  .bubble-store-card { background: #2b2044; border-top: 3px solid $primary-color; padding: 30px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; }
+  .bubble-store-card img { border-radius: 18%; }
+  .bubble-store-card > div { flex: 1 1 220px; }
+  .bubble-store-name { margin: 0 0 12px; font-family: $heading-font; font-size: 1.45rem; letter-spacing: -.035em; }
+  .bubble-store-card .download-status { margin: 0; padding: 0; border: 0; background: none; color: #e0dce6; }
+  .bubble-faq details[open] summary { color: #386c55; }
+  .bubble-notice { padding-block: 40px; }
+  .bubble-notice h2 { font-size: 1.15rem; letter-spacing: -.02em; }
+  .bubble-notice p { margin-top: 8px; max-width: 90ch; color: var(--muted); font-size: .9rem; }
+
+  @keyframes bubble-rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+  @keyframes bubble-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @supports (animation-timeline: view()) {
+    .bubble-reveal { animation: bubble-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+    .bubble-draw { stroke-dasharray: 1; animation: bubble-draw linear both; animation-timeline: view(); animation-range: entry 30% cover 45%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bubble-reveal, .bubble-draw { animation: none !important; }
+    .bubble-draw { stroke-dasharray: none; }
+  }
+  @media (max-width: 1100px) {
+    .bubble-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .bubble-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 767px) {
+    .bubble-split, .bubble-grid, .bubble-steps { grid-template-columns: minmax(0, 1fr); }
+    .bubble-card-wide { grid-column: span 1; }
+    .bubble-card { min-height: 0; }
+    .bubble-split .bubble-lead { margin-top: 0; }
+    .bubble-actions .button { flex: 1 1 100%; }
+  }
+}
+// Portfolio tile: show the transparent bubble artwork whole on a dark ground.
+.app-tile-bubble figure { background: $secondary-color; display: grid; place-items: center; }
+.app-tile-bubble figure img { object-fit: contain; padding: clamp(24px, 4vw, 48px); max-height: 420px; }
+@media (max-width: 767px) { .app-tile-bubble figure img { aspect-ratio: auto; height: auto; } }

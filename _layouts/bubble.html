@@ -1,0 +1,158 @@
+---
+layout: default
+---
+{% assign copy = site.translations[site.lang] %}
+{% assign product = copy.apps[page.app_id] %}
+{% assign detail = copy.bubble_detail %}
+{% if page.store_url %}{% assign primary_href = page.store_url %}{% else %}{% assign primary_href = '#download' %}{% endif %}
+<div class="bubble-page">
+<section class="hero bubble-hero">
+  <div class="shell product-hero">
+    <div>
+      <a class="back" href="{{ '/' | localized_url }}">← {{ copy.common.back }}</a>
+      <p class="eyebrow">{{ detail.hero.eyebrow }}</p>
+      <h1>{{ detail.hero.title }}</h1>
+      <p class="lead">{{ detail.hero.lead }}</p>
+      <div class="actions bubble-actions">
+        <a class="button" href="{{ primary_href }}">{% if page.store_url %}{{ detail.download.cta }} <span aria-hidden="true">→</span>{% else %}{{ detail.hero.cta_pending }}{% endif %}</a>
+        <a class="button button-ghost" href="#schutz">{{ detail.hero.secondary_cta }}</a>
+      </div>
+      <p class="bubble-note">{{ detail.hero.note }}</p>
+    </div>
+    <figure class="bubble-hero-image">
+      <img src="{{ page.image | asset_url }}" width="{{ page.image_width }}" height="{{ page.image_height }}" alt="{{ product.image_alt | escape }}" fetchpriority="high" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<section class="section shell bubble-split">
+  <div class="bubble-reveal">
+    <p class="eyebrow bubble-eyebrow">{{ detail.principle.eyebrow }}</p>
+    <h2>{{ detail.principle.title }}</h2>
+  </div>
+  <p class="bubble-lead bubble-reveal">{{ detail.principle.text }}</p>
+</section>
+
+<section id="schutz" class="section bubble-sand">
+  <div class="shell">
+    <div class="bubble-heading bubble-reveal">
+      <p class="eyebrow bubble-eyebrow">{{ detail.protect.eyebrow }}</p>
+      <h2>{{ detail.protect.title }}</h2>
+      <p class="bubble-lead">{{ detail.protect.intro }}</p>
+    </div>
+    <div class="bubble-grid">
+      <article class="bubble-card bubble-card-primary bubble-card-wide bubble-reveal">
+        <span class="bubble-card-icon">{% include bubble-icon.html name='family' %}</span>
+        <div><h3>{{ detail.protect.family.title }}</h3><p>{{ detail.protect.family.text }}</p></div>
+      </article>
+      {% for tile in detail.protect.tiles %}
+      <article class="bubble-card bubble-reveal">
+        <span class="bubble-card-icon">{% include bubble-icon.html name=tile.icon %}</span>
+        <div><h3>{{ tile.title }}</h3><p>{{ tile.text }}</p></div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="funktionen" class="section shell">
+  <div class="bubble-heading bubble-reveal">
+    <p class="eyebrow bubble-eyebrow">{{ detail.features.eyebrow }}</p>
+    <h2>{{ detail.features.title }}</h2>
+    <p class="bubble-lead">{{ detail.features.text }}</p>
+  </div>
+  <figure class="bubble-screenshot bubble-reveal">
+    <img src="{{ '/assets/images/apps/bubble/main-window.webp' | asset_url }}" width="2080" height="1360" alt="{{ detail.features.screenshot_alt | escape }}" loading="lazy" decoding="async">
+  </figure>
+  <div class="bubble-features">
+    {% for feature in detail.features.items %}
+    <article class="bubble-reveal"><h3>{{ feature.title }}</h3><p>{{ feature.text }}</p></article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="menueleiste" class="section tinted">
+  <div class="shell product-hero bubble-menubar">
+    <div class="bubble-reveal">
+      <p class="eyebrow bubble-eyebrow">{{ detail.menubar.eyebrow }}</p>
+      <h2>{{ detail.menubar.title }}</h2>
+      <ul class="bubble-states">
+        <li>{% include bubble-icon.html name='circle' %}<p><strong>{{ detail.menubar.circle_label }}</strong> {{ detail.menubar.circle_text }}</p></li>
+        <li>{% include bubble-icon.html name='triangle' %}<p><strong>{{ detail.menubar.triangle_label }}</strong> {{ detail.menubar.triangle_text }}</p></li>
+      </ul>
+    </div>
+    <figure class="bubble-reveal">
+      <img src="{{ '/assets/images/apps/bubble/menubar-popover.webp' | asset_url }}" width="1640" height="1040" alt="{{ detail.menubar.popover_alt | escape }}" loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<section id="how-it-works" class="section shell">
+  <div class="bubble-heading bubble-reveal">
+    <p class="eyebrow bubble-eyebrow">{{ detail.steps.eyebrow }}</p>
+    <h2>{{ detail.steps.title }}</h2>
+  </div>
+  <ol class="bubble-steps">
+    {% for step in detail.steps.items %}
+    <li class="bubble-reveal"><span class="bubble-step-number" aria-hidden="true">{{ step.number }}</span><h3>{{ step.title }}</h3><p>{{ step.text }}</p></li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section id="fuer-wen" class="section bubble-sand">
+  <div class="shell">
+    <div class="bubble-heading bubble-reveal">
+      <p class="eyebrow bubble-eyebrow">{{ detail.audience.eyebrow }}</p>
+      <h2>{{ detail.audience.title }}</h2>
+      <p class="bubble-lead">{{ detail.audience.intro }}</p>
+    </div>
+    <div class="bubble-grid bubble-grid-audience">
+      {% for item in detail.audience.items %}
+      <article class="bubble-card bubble-card-{{ item.variant }} bubble-reveal">
+        <div><p class="eyebrow">{{ item.label }}</p><h3>{{ item.title }}</h3><p>{{ item.text }}</p></div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="download" class="section bubble-dark">
+  <div class="shell product-hero">
+    <h2 class="bubble-reveal">{{ detail.download.title }}</h2>
+    <div class="bubble-store-card bubble-reveal">
+      <img src="{{ page.icon | asset_url }}" width="88" height="88" alt="">
+      <div>
+        <p class="bubble-store-name">{{ detail.download.product }}</p>
+        {% if page.store_url %}<a class="button" href="{{ page.store_url }}">{{ detail.download.cta }} <span aria-hidden="true">→</span></a>
+        {% else %}<p class="download-status">{{ detail.download.status }}</p>{% endif %}
+        <p class="bubble-note">{{ detail.download.ios }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section shell faq bubble-faq">
+  <h2>{{ copy.common.faq }}</h2>
+  {% for item in detail.faq %}<details{% if forloop.first %} open{% endif %}>
+  <summary>{{ item.question }}</summary>
+  <p>{{ item.answer }}</p>
+  </details>{% endfor %}
+</section>
+
+<section class="section shell bubble-notice">
+  <h2>{{ detail.notice.title }}</h2>
+  <p>{{ detail.notice.text }}</p>
+</section>
+
+<section class="section support">
+  <div class="shell">
+    <h2>{{ copy.common.contact }}</h2>
+    {% if page.support_email %}
+    <p>{{ copy.common.contact_text }}</p>
+    {% assign support_subject = page.support_subject[site.lang] | url_encode | replace: '+', '%20' %}
+    <div class="actions"><a class="button" href="mailto:{{ page.support_email | escape }}?subject={{ support_subject }}">{{ copy.common.contact_button }}</a></div>
+    {% else %}<p>{{ product.support_pending | default: copy.common.support_pending }}</p>{% endif %}
+    {% include legal-links.html app=page %}
+  </div>
+</section>
+</div>
